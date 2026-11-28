@@ -12,7 +12,7 @@ from import_editions import expected, validate, load, atomic_json
 from sync_channel import ROOT, STATE, LIMIT, digest, check_repo, git
 
 def normalize(name):
-    return unicodedata.normalize("NFC", re.sub(r"\s+", " ", name.strip())).casefold()
+    return unicodedata.normalize("NFC", re.sub(r"[\s_]+", " ", name.strip())).casefold()
 
 def scan(folder, targets):
     by_name = collections.defaultdict(list)
@@ -103,6 +103,12 @@ def main():
         print("UNRESOLVED", mid, name)
     for name in report["unmatched_files"]:
         print("UNMATCHED", name)
+    for name, info in report["same_name_multiple_message_ids"].items():
+        print("AMBIGUOUS", name, "IDs:", info["ids"], "SHA256:", info["sha256"])
+    for name, error in report["invalid_files"].items():
+        print("INVALID", name, error)
+    for mid, names in report["different_content_same_name"].items():
+        print("CONFLICT", mid, names)
     if not args.publish:
         print("Dry run: no repository files changed.")
         return

@@ -760,5 +760,19 @@
     "year": 1946,
     "category": "plays",
     "available": false
+  },
+  {
+    "id": 90,
+    "title": "Вся Агата Кристи в одном томе",
+    "original": "Электронное собрание произведений",
+    "category": "other",
+    "available": false,
+    "description": "Сборник EPUB, опубликованный 13 апреля 2025 года. 19,8 МБ. Содержание отдельных произведений внутри файла пока не сверено.",
+    "telegramFiles": [
+      {
+        "title": "Открыть собрание (EPUB)",
+        "url": "https://t.me/books_AgKr/297"
+      }
+    ]
   }
 ]

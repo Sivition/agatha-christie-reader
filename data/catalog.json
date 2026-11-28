@@ -70,5 +70,22 @@
 {"id":69,"title":"Разлука весной","original":"Absent in the Spring","year":1944,"category":"westmacott","available":false},
 {"id":70,"title":"Роза и тис","original":"The Rose and the Yew Tree","year":1948,"category":"westmacott","available":false},
 {"id":71,"title":"Дочь есть дочь","original":"A Daughter's a Daughter","year":1952,"category":"westmacott","available":false},
-{"id":72,"title":"Бремя любви","original":"The Burden","year":1956,"category":"westmacott","available":false}
+{"id":72,"title":"Бремя любви","original":"The Burden","year":1956,"category":"westmacott","available":false},
+{"id":73,"title":"Приключение Звезды Запада","original":"The Adventure of the Western Star","year":1923,"category":"stories","available":false,"aliases":["Приключения Звезды Запада","Эркюль Пуаро"]},
+{"id":74,"title":"Трагедия в Марсдон-Мэноре","original":"The Tragedy at Marsdon Manor","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":75,"title":"Подозрительно дешёвая квартира","original":"The Adventure of the Cheap Flat","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":76,"title":"Загадка Охотничьего приюта","original":"The Mystery of Hunter's Lodge","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":77,"title":"Кража на миллион долларов","original":"The Million Dollar Bond Robbery","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":78,"title":"Проклятие египетской гробницы","original":"The Adventure of the Egyptian Tomb","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":79,"title":"Переполох в отеле Гранд Метрополитен","original":"The Jewel Robbery at the Grand Metropolitan","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":80,"title":"Похищение премьер-министра","original":"The Kidnapped Prime Minister","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":81,"title":"Исчезновение мистера Дэвенхейма","original":"The Disappearance of Mr Davenheim","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":82,"title":"Тайна итальянского аристократа","original":"The Adventure of the Italian Nobleman","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":83,"title":"Дело о пропавшем завещании","original":"The Case of the Missing Will","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро"]},
+{"id":84,"title":"Происшествие в экспрессе на Плимут","original":"The Plymouth Express","year":1923,"category":"stories","available":false,"aliases":["Эркюль Пуаро","Плимутский экспресс"]},
+{"id":85,"title":"Чёрный кофе","original":"Black Coffee","year":1930,"category":"plays","available":false},
+{"id":86,"title":"Мышеловка","original":"The Mousetrap","year":1952,"category":"plays","available":false},
+{"id":87,"title":"Свидетель обвинения (пьеса)","original":"Witness for the Prosecution (play)","year":1953,"category":"plays","available":false},
+{"id":88,"title":"Паутина","original":"Spider's Web","year":1954,"category":"plays","available":false},
+{"id":89,"title":"Убийство на Ниле (пьеса)","original":"Murder on the Nile (play)","year":1946,"category":"plays","available":false}
 ]

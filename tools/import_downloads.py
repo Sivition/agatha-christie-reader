@@ -45,7 +45,7 @@ def scan(folder, targets):
             validate(p, targets[mids[0]][0])
             sha = digest(p)
         except Exception as exc:
-            invalid[rel] = type(exc).__name__ + ": " + str(exc)
+            invalid[rel] = f"{p.stat().st_size} bytes; " + type(exc).__name__ + ": " + str(exc)
             continue
         if len(mids) != 1:
             collisions[rel] = {"ids":mids, "sha256":sha}
@@ -60,6 +60,19 @@ def scan(folder, targets):
         matched[mid] = (p, sha)
         if len(items) > 1:
             duplicates[str(mid)] = [p.relative_to(folder).as_posix() for p, _ in items]
+    # Identical local copies can serve both same-name catalog entries, but
+    # record the inference rather than claiming exact Telegram provenance.
+    resolved_identical = {}
+    groups = collections.defaultdict(list)
+    for rel, info in collisions.items():
+        groups[tuple(info["ids"])].append((rel, info["sha256"]))
+    for ids, items in groups.items():
+        if len(items) != len(ids) or len({sha for _, sha in items}) != 1:
+            continue
+        for mid, (rel, sha) in zip(sorted(ids), sorted(items)):
+            matched[mid] = (folder / rel, sha)
+            resolved_identical[str(mid)] = {"file":rel, "sha256":sha, "candidate_ids":list(ids)}
+            del collisions[rel]
     report = {
         "catalog_editions": len(targets), "downloaded_files": total,
         "matched": len(matched),
@@ -67,6 +80,7 @@ def scan(folder, targets):
                     for mid,(p,sha) in sorted(matched.items())},
         "missing_or_unresolved": {str(mid):names[mid] for mid in sorted(set(targets)-set(matched))},
         "same_name_multiple_message_ids": collisions,
+        "identical_same_name_inference": resolved_identical,
         "different_content_same_name": conflicts,
         "identical_local_duplicates": duplicates,
         "unmatched_files": unknown, "invalid_files": invalid
@@ -91,7 +105,8 @@ def main():
     atomic_json(report_path, report)
     print("Catalog editions:", report["catalog_editions"])
     print("Downloaded FB2/EPUB:", report["downloaded_files"])
-    print("Unambiguous filename matches:", report["matched"])
+    print("Matched editions:", report["matched"])
+    print("Identical same-name inferred matches:", len(report["identical_same_name_inference"]))
     print("Missing/unresolved:", len(report["missing_or_unresolved"]))
     print("Ambiguous names:", len(report["same_name_multiple_message_ids"]))
     print("Conflicting local files:", len(report["different_content_same_name"]))
@@ -114,7 +129,7 @@ def main():
         return
     if not matched:
         parser.error("No unambiguous matches")
-    print("Only unambiguous filename matches will be considered.")
+    print("Unique filename matches and byte-identical same-name groups will be considered.")
     print("Filenames do not independently prove Telegram message provenance.")
     print("Public GitHub Pages files can be downloaded by everyone.")
     if input("Confirm public redistribution rights for these editions; type PUBLIC: ").strip() != "PUBLIC":
@@ -157,7 +172,7 @@ def main():
         rel = out.relative_to(ROOT).as_posix()
         paths.append(rel)
         manifest[str(mid)] = {"file":rel, "format":fmt, "rights":"owner-authorized",
-                              "source":"Owner-supplied original download, filename match and explicit public redistribution approval",
+                              "source":("Owner-supplied identical same-name copies; exact message provenance inferred; explicit public redistribution approval" if str(mid) in report["identical_same_name_inference"] else "Owner-supplied original download, filename match and explicit public redistribution approval"),
                               "telegram":f"https://t.me/books_AgKr/{mid}", "sha256":sha}
     atomic_json(index, manifest)
     paths.append(index.relative_to(ROOT).as_posix())

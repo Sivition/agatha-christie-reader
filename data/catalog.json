@@ -5,7 +5,26 @@
     "original": "The Mysterious Affair at Styles",
     "year": 1920,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "01 Загадочное происшествие в Стайлзе 2015.fb2 · №101",
+        "url": "https://t.me/books_AgKr/101"
+      },
+      {
+        "title": "01 Таинственное происшествие в Стайлз.fb2 · №102",
+        "url": "https://t.me/books_AgKr/102"
+      },
+      {
+        "title": "01 Загадочное происшествие в Стайлзе 2009.fb2 · №105",
+        "url": "https://t.me/books_AgKr/105"
+      }
+    ],
+    "aliases": [
+      "Загадочное происшествие в Стайлзе 2015",
+      "Таинственное происшествие в Стайлз",
+      "Загадочное происшествие в Стайлзе 2009"
+    ]
   },
   {
     "id": 2,
@@ -13,7 +32,20 @@
     "original": "The Secret Adversary",
     "year": 1922,
     "category": "tommy",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "1. Таинственный противник (2008).fb2 · №135",
+        "url": "https://t.me/books_AgKr/135"
+      },
+      {
+        "title": "1. Таинственный противник (2015).fb2 · №136",
+        "url": "https://t.me/books_AgKr/136"
+      }
+    ],
+    "aliases": [
+      "Таинственный противник"
+    ]
   },
   {
     "id": 3,
@@ -21,7 +53,21 @@
     "original": "The Murder on the Links",
     "year": 1923,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "02 Убийство на поле для гольфа 2009.fb2 · №94",
+        "url": "https://t.me/books_AgKr/94"
+      },
+      {
+        "title": "02 Убийство на поле для гольфа 1998.fb2 · №98",
+        "url": "https://t.me/books_AgKr/98"
+      }
+    ],
+    "aliases": [
+      "Убийство на поле для гольфа 2009",
+      "Убийство на поле для гольфа 1998"
+    ]
   },
   {
     "id": 4,
@@ -29,7 +75,21 @@
     "original": "The Man in the Brown Suit",
     "year": 1924,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "1 Человек в коричневом костюме 2008.fb2 · №275",
+        "url": "https://t.me/books_AgKr/275"
+      },
+      {
+        "title": "1. Человек в коричневом костюме.fb2 · №279",
+        "url": "https://t.me/books_AgKr/279"
+      }
+    ],
+    "aliases": [
+      "Человек в коричневом костюме 2008",
+      "Человек в коричневом костюме"
+    ]
   },
   {
     "id": 5,
@@ -37,7 +97,32 @@
     "original": "The Secret of Chimneys",
     "year": 1925,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "1. Тайна замка Чимниз (2015).fb2 · №151",
+        "url": "https://t.me/books_AgKr/151"
+      },
+      {
+        "title": "1. Тайна замка Чимниз (2009).fb2 · №152",
+        "url": "https://t.me/books_AgKr/152"
+      },
+      {
+        "title": "1. Тайна замка Чимниз (1996).fb2 · №154",
+        "url": "https://t.me/books_AgKr/154"
+      },
+      {
+        "title": "1. Тайна замка Чимниз (1997).fb2 · №155",
+        "url": "https://t.me/books_AgKr/155"
+      },
+      {
+        "title": "1. Тайна замка Чимниз (2015).fb2 · №292",
+        "url": "https://t.me/books_AgKr/292"
+      }
+    ],
+    "aliases": [
+      "Тайна замка Чимниз"
+    ]
   },
   {
     "id": 6,
@@ -45,7 +130,20 @@
     "original": "The Murder of Roger Ackroyd",
     "year": 1926,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "06. Убийство Роджера Экройда (2009).fb2 · №5",
+        "url": "https://t.me/books_AgKr/5"
+      },
+      {
+        "title": "06. Убийство Роджера Экройда (1991).fb2 · №82",
+        "url": "https://t.me/books_AgKr/82"
+      }
+    ],
+    "aliases": [
+      "Убийство Роджера Экройда"
+    ]
   },
   {
     "id": 7,
@@ -53,7 +151,20 @@
     "original": "The Big Four",
     "year": 1927,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "07. Большая четвёрка (2000).fb2 · №6",
+        "url": "https://t.me/books_AgKr/6"
+      },
+      {
+        "title": "07. Большая четвёрка (2009).fb2 · №106",
+        "url": "https://t.me/books_AgKr/106"
+      }
+    ],
+    "aliases": [
+      "Большая четвёрка"
+    ]
   },
   {
     "id": 8,
@@ -61,7 +172,28 @@
     "original": "The Mystery of the Blue Train",
     "year": 1928,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "08. Тайна «Голубого поезда» (2016).fb2 · №84",
+        "url": "https://t.me/books_AgKr/84"
+      },
+      {
+        "title": "08. Тайна «Голубого поезда» (2009).fb2 · №92",
+        "url": "https://t.me/books_AgKr/92"
+      },
+      {
+        "title": "08. Тайна «Голубого поезда» (1993).fb2 · №97",
+        "url": "https://t.me/books_AgKr/97"
+      },
+      {
+        "title": "08. Тайна «Голубого поезда» (1991).fb2 · №100",
+        "url": "https://t.me/books_AgKr/100"
+      }
+    ],
+    "aliases": [
+      "Тайна «Голубого поезда»"
+    ]
   },
   {
     "id": 9,
@@ -69,7 +201,29 @@
     "original": "The Seven Dials Mystery",
     "year": 1929,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "2. Тайна семи циферблатов (2017).fb2 · №143",
+        "url": "https://t.me/books_AgKr/143"
+      },
+      {
+        "title": "2. Тайна семи циферблатов (2009).fb2 · №145",
+        "url": "https://t.me/books_AgKr/145"
+      },
+      {
+        "title": "2. Тайна семи циферблатов (1996).fb2 · №147",
+        "url": "https://t.me/books_AgKr/147"
+      },
+      {
+        "title": "2. Тайна семи будильников.fb2 · №149",
+        "url": "https://t.me/books_AgKr/149"
+      }
+    ],
+    "aliases": [
+      "Тайна семи циферблатов",
+      "Тайна семи будильников"
+    ]
   },
   {
     "id": 10,
@@ -77,7 +231,20 @@
     "original": "The Murder at the Vicarage",
     "year": 1930,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "01. Убийство в доме викария (2017).fb2 · №255",
+        "url": "https://t.me/books_AgKr/255"
+      },
+      {
+        "title": "01. Убийство в доме викария.fb2 · №270",
+        "url": "https://t.me/books_AgKr/270"
+      }
+    ],
+    "aliases": [
+      "Убийство в доме викария"
+    ]
   },
   {
     "id": 11,
@@ -85,7 +252,16 @@
     "original": "Peril at End House",
     "year": 1932,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "10. Загадка Эндхауза.fb2 · №77",
+        "url": "https://t.me/books_AgKr/77"
+      }
+    ],
+    "aliases": [
+      "Загадка Эндхауза"
+    ]
   },
   {
     "id": 12,
@@ -93,7 +269,25 @@
     "original": "Lord Edgware Dies",
     "year": 1933,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "13. Смерть лорда Эджвера (2020).fb2 · №99",
+        "url": "https://t.me/books_AgKr/99"
+      },
+      {
+        "title": "13. Смерть лорда Эджвера (2008).fb2 · №104",
+        "url": "https://t.me/books_AgKr/104"
+      },
+      {
+        "title": "13. Смерть лорда Эдвера.fb2 · №109",
+        "url": "https://t.me/books_AgKr/109"
+      }
+    ],
+    "aliases": [
+      "Смерть лорда Эджвера",
+      "Смерть лорда Эдвера"
+    ]
   },
   {
     "id": 13,
@@ -101,7 +295,21 @@
     "original": "Murder on the Orient Express",
     "year": 1934,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "14 Убийство в «Восточном экспрессе» 2016.fb2 · №85",
+        "url": "https://t.me/books_AgKr/85"
+      },
+      {
+        "title": "14 Убийство в «Восточном экспрессе» 2009.fb2 · №93",
+        "url": "https://t.me/books_AgKr/93"
+      }
+    ],
+    "aliases": [
+      "Убийство в «Восточном экспрессе» 2016",
+      "Убийство в «Восточном экспрессе» 2009"
+    ]
   },
   {
     "id": 14,
@@ -109,7 +317,32 @@
     "original": "Three Act Tragedy",
     "year": 1934,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "15. Трагедия в трёх актах.fb2 · №83",
+        "url": "https://t.me/books_AgKr/83"
+      },
+      {
+        "title": "15. Трагедия в трёх актах (2009).fb2 · №86",
+        "url": "https://t.me/books_AgKr/86"
+      },
+      {
+        "title": "15. Трагедия в трёх актах (2016).fb2 · №87",
+        "url": "https://t.me/books_AgKr/87"
+      },
+      {
+        "title": "3. Трагедия в трёх актах (2009).fb2 · №237",
+        "url": "https://t.me/books_AgKr/237"
+      },
+      {
+        "title": "3. Трагедия в трёх актах.fb2 · №238",
+        "url": "https://t.me/books_AgKr/238"
+      }
+    ],
+    "aliases": [
+      "Трагедия в трёх актах"
+    ]
   },
   {
     "id": 15,
@@ -117,7 +350,20 @@
     "original": "Murder in Mesopotamia",
     "year": 1936,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "18. Убийство в Месопотамии (1995).fb2 · №31",
+        "url": "https://t.me/books_AgKr/31"
+      },
+      {
+        "title": "18. Убийство в Месопотамии (2008).fb2 · №32",
+        "url": "https://t.me/books_AgKr/32"
+      }
+    ],
+    "aliases": [
+      "Убийство в Месопотамии"
+    ]
   },
   {
     "id": 16,
@@ -125,7 +371,30 @@
     "original": "The ABC Murders",
     "year": 1936,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "17. Убийства по алфавиту (2015).fb2 · №41",
+        "url": "https://t.me/books_AgKr/41"
+      },
+      {
+        "title": "17. Убийство по алфавиту.fb2 · №42",
+        "url": "https://t.me/books_AgKr/42"
+      },
+      {
+        "title": "17. Убийства по алфавиту (2008).fb2 · №50",
+        "url": "https://t.me/books_AgKr/50"
+      },
+      {
+        "title": "17. В алфавитном порядке.fb2 · №59",
+        "url": "https://t.me/books_AgKr/59"
+      }
+    ],
+    "aliases": [
+      "Убийства по алфавиту",
+      "Убийство по алфавиту",
+      "В алфавитном порядке"
+    ]
   },
   {
     "id": 17,
@@ -133,7 +402,24 @@
     "original": "Death on the Nile",
     "year": 1937,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "23. Смерть на Ниле (2015).fb2 · №33",
+        "url": "https://t.me/books_AgKr/33"
+      },
+      {
+        "title": "23. Смерть на Ниле.fb2 · №45",
+        "url": "https://t.me/books_AgKr/45"
+      },
+      {
+        "title": "3. Смерть на Ниле.fb2 · №281",
+        "url": "https://t.me/books_AgKr/281"
+      }
+    ],
+    "aliases": [
+      "Смерть на Ниле"
+    ]
   },
   {
     "id": 18,
@@ -141,7 +427,21 @@
     "original": "Dumb Witness",
     "year": 1937,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "20. Безмолвный свидетель.fb2 · №3",
+        "url": "https://t.me/books_AgKr/3"
+      },
+      {
+        "title": "20. Немой свидетель.fb2 · №7",
+        "url": "https://t.me/books_AgKr/7"
+      }
+    ],
+    "aliases": [
+      "Безмолвный свидетель",
+      "Немой свидетель"
+    ]
   },
   {
     "id": 19,
@@ -149,7 +449,24 @@
     "original": "Appointment with Death",
     "year": 1938,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "25. Свидание со смертью (1998).fb2 · №9",
+        "url": "https://t.me/books_AgKr/9"
+      },
+      {
+        "title": "25. Свидание со смертью (2015).fb2 · №72",
+        "url": "https://t.me/books_AgKr/72"
+      },
+      {
+        "title": "25. Свидание со смертью (2008).fb2 · №79",
+        "url": "https://t.me/books_AgKr/79"
+      }
+    ],
+    "aliases": [
+      "Свидание со смертью"
+    ]
   },
   {
     "id": 20,
@@ -157,7 +474,34 @@
     "original": "Hercule Poirot's Christmas",
     "year": 1938,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "26. Рождество Эркюля Пуаро (2017).fb2 · №23",
+        "url": "https://t.me/books_AgKr/23"
+      },
+      {
+        "title": "26. Убийство на Рождество.fb2 · №24",
+        "url": "https://t.me/books_AgKr/24"
+      },
+      {
+        "title": "26. Рождество Эркюля Пуаро (2014).fb2 · №34",
+        "url": "https://t.me/books_AgKr/34"
+      },
+      {
+        "title": "26. Рождество Эркюля Пуаро (1991).fb2 · №46",
+        "url": "https://t.me/books_AgKr/46"
+      },
+      {
+        "title": "26. Рождественское убийство.fb2 · №60",
+        "url": "https://t.me/books_AgKr/60"
+      }
+    ],
+    "aliases": [
+      "Рождество Эркюля Пуаро",
+      "Убийство на Рождество",
+      "Рождественское убийство"
+    ]
   },
   {
     "id": 21,
@@ -165,7 +509,20 @@
     "original": "Evil Under the Sun",
     "year": 1941,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "30. Зло под солнцем (2020).fb2 · №4",
+        "url": "https://t.me/books_AgKr/4"
+      },
+      {
+        "title": "30. Зло под солнцем.fb2 · №80",
+        "url": "https://t.me/books_AgKr/80"
+      }
+    ],
+    "aliases": [
+      "Зло под солнцем"
+    ]
   },
   {
     "id": 22,
@@ -173,7 +530,20 @@
     "original": "One, Two, Buckle My Shoe",
     "year": 1940,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "28. Раз, два — пряжку застегни (2008).fb2 · №61",
+        "url": "https://t.me/books_AgKr/61"
+      },
+      {
+        "title": "28. Раз, два — пряжку застегни.fb2 · №62",
+        "url": "https://t.me/books_AgKr/62"
+      }
+    ],
+    "aliases": [
+      "Раз, два — пряжку застегни"
+    ]
   },
   {
     "id": 23,
@@ -181,7 +551,24 @@
     "original": "Sad Cypress",
     "year": 1940,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "27. Печальный кипарис (2020).fb2 · №10",
+        "url": "https://t.me/books_AgKr/10"
+      },
+      {
+        "title": "27. Печальный кипарис.fb2 · №11",
+        "url": "https://t.me/books_AgKr/11"
+      },
+      {
+        "title": "27. Печальный кипарис (2008).fb2 · №17",
+        "url": "https://t.me/books_AgKr/17"
+      }
+    ],
+    "aliases": [
+      "Печальный кипарис"
+    ]
   },
   {
     "id": 24,
@@ -189,7 +576,25 @@
     "original": "N or M?",
     "year": 1941,
     "category": "tommy",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "3. Икс или игрек (2016).fb2 · №133",
+        "url": "https://t.me/books_AgKr/133"
+      },
+      {
+        "title": "3. Икс или игрек (2008).fb2 · №137",
+        "url": "https://t.me/books_AgKr/137"
+      },
+      {
+        "title": "3. Агент «Н» или «М».fb2 · №138",
+        "url": "https://t.me/books_AgKr/138"
+      }
+    ],
+    "aliases": [
+      "Икс или игрек",
+      "Агент «Н» или «М»"
+    ]
   },
   {
     "id": 25,
@@ -197,7 +602,24 @@
     "original": "Five Little Pigs",
     "year": 1942,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "31. Пять поросят (2020).fb2 · №51",
+        "url": "https://t.me/books_AgKr/51"
+      },
+      {
+        "title": "31. Пять поросят (2008).fb2 · №64",
+        "url": "https://t.me/books_AgKr/64"
+      },
+      {
+        "title": "31. Пять поросят (2000).fb2 · №81",
+        "url": "https://t.me/books_AgKr/81"
+      }
+    ],
+    "aliases": [
+      "Пять поросят"
+    ]
   },
   {
     "id": 26,
@@ -205,7 +627,16 @@
     "original": "The Body in the Library",
     "year": 1942,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "03. Труп в библиотеке.fb2 · №259",
+        "url": "https://t.me/books_AgKr/259"
+      }
+    ],
+    "aliases": [
+      "Труп в библиотеке"
+    ]
   },
   {
     "id": 27,
@@ -213,7 +644,26 @@
     "original": "The Moving Finger",
     "year": 1942,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "04. Отравленное перо.fb2 · №253",
+        "url": "https://t.me/books_AgKr/253"
+      },
+      {
+        "title": "04. Одним пальцем.fb2 · №256",
+        "url": "https://t.me/books_AgKr/256"
+      },
+      {
+        "title": "04. Каникулы в Лимстоке.fb2 · №260",
+        "url": "https://t.me/books_AgKr/260"
+      }
+    ],
+    "aliases": [
+      "Отравленное перо",
+      "Одним пальцем",
+      "Каникулы в Лимстоке"
+    ]
   },
   {
     "id": 28,
@@ -221,7 +671,30 @@
     "original": "The Hollow",
     "year": 1946,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "32. Смерть у бассейна.fb2 · №25",
+        "url": "https://t.me/books_AgKr/25"
+      },
+      {
+        "title": "32. Лощина (2019).fb2 · №35",
+        "url": "https://t.me/books_AgKr/35"
+      },
+      {
+        "title": "32. Лощина.fb2 · №36",
+        "url": "https://t.me/books_AgKr/36"
+      },
+      {
+        "title": "32. Долина.fb2 · №53",
+        "url": "https://t.me/books_AgKr/53"
+      }
+    ],
+    "aliases": [
+      "Смерть у бассейна",
+      "Лощина",
+      "Долина"
+    ]
   },
   {
     "id": 29,
@@ -229,7 +702,25 @@
     "original": "By the Pricking of My Thumbs",
     "year": 1968,
     "category": "tommy",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "4. Щёлкни пальцем только раз (2009).fb2 · №130",
+        "url": "https://t.me/books_AgKr/130"
+      },
+      {
+        "title": "4. Щёлкни пальцем только раз (1998).fb2 · №131",
+        "url": "https://t.me/books_AgKr/131"
+      },
+      {
+        "title": "4. Дама исчезает.fb2 · №132",
+        "url": "https://t.me/books_AgKr/132"
+      }
+    ],
+    "aliases": [
+      "Щёлкни пальцем только раз",
+      "Дама исчезает"
+    ]
   },
   {
     "id": 30,
@@ -237,7 +728,16 @@
     "original": "Hallowe'en Party",
     "year": 1969,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "42. Вечеринка в Хэллоуин.fb2 · №56",
+        "url": "https://t.me/books_AgKr/56"
+      }
+    ],
+    "aliases": [
+      "Вечеринка в Хэллоуин"
+    ]
   },
   {
     "id": 31,
@@ -245,7 +745,20 @@
     "original": "Passenger to Frankfurt",
     "year": 1970,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "18. Пассажир из Франкфурта (2016).fb2 · №204",
+        "url": "https://t.me/books_AgKr/204"
+      },
+      {
+        "title": "18. Пассажир из Франкфурта (2009).fb2 · №211",
+        "url": "https://t.me/books_AgKr/211"
+      }
+    ],
+    "aliases": [
+      "Пассажир из Франкфурта"
+    ]
   },
   {
     "id": 32,
@@ -253,7 +766,20 @@
     "original": "Nemesis",
     "year": 1971,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "14. Немезида (2008).fb2 · №245",
+        "url": "https://t.me/books_AgKr/245"
+      },
+      {
+        "title": "14. Немезида (2015).fb2 · №268",
+        "url": "https://t.me/books_AgKr/268"
+      }
+    ],
+    "aliases": [
+      "Немезида"
+    ]
   },
   {
     "id": 33,
@@ -261,7 +787,25 @@
     "original": "Curtain: Poirot's Last Case",
     "year": 1975,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "45. Занавес. Последнее дело Пуаро.fb2 · №29",
+        "url": "https://t.me/books_AgKr/29"
+      },
+      {
+        "title": "45. Занавес.fb2 · №30",
+        "url": "https://t.me/books_AgKr/30"
+      },
+      {
+        "title": "45. Занавес (1992).fb2 · №40",
+        "url": "https://t.me/books_AgKr/40"
+      }
+    ],
+    "aliases": [
+      "Занавес. Последнее дело Пуаро",
+      "Занавес"
+    ]
   },
   {
     "id": 34,
@@ -269,7 +813,21 @@
     "original": "Sleeping Murder",
     "year": 1976,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "15. Спящее убийство.fb2 · №262",
+        "url": "https://t.me/books_AgKr/262"
+      },
+      {
+        "title": "15. Спящий убийца.fb2 · №269",
+        "url": "https://t.me/books_AgKr/269"
+      }
+    ],
+    "aliases": [
+      "Спящее убийство",
+      "Спящий убийца"
+    ]
   },
   {
     "id": 35,
@@ -277,7 +835,16 @@
     "original": "The Sittaford Mystery",
     "year": 1931,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "02. Загадка Ситтафорда.fb2 · №228",
+        "url": "https://t.me/books_AgKr/228"
+      }
+    ],
+    "aliases": [
+      "Загадка Ситтафорда"
+    ]
   },
   {
     "id": 36,
@@ -285,7 +852,25 @@
     "original": "Why Didn't They Ask Evans?",
     "year": 1934,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "04. Почему не Эванс (2022).fb2 · №194",
+        "url": "https://t.me/books_AgKr/194"
+      },
+      {
+        "title": "04. Почему не Эванс.fb2 · №195",
+        "url": "https://t.me/books_AgKr/195"
+      },
+      {
+        "title": "04. Почему же не Эванс.fb2 · №224",
+        "url": "https://t.me/books_AgKr/224"
+      }
+    ],
+    "aliases": [
+      "Почему не Эванс",
+      "Почему же не Эванс"
+    ]
   },
   {
     "id": 37,
@@ -293,7 +878,24 @@
     "original": "Death in the Clouds",
     "year": 1935,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "16. Смерть в облаках (2016).fb2 · №69",
+        "url": "https://t.me/books_AgKr/69"
+      },
+      {
+        "title": "16. Смерть в облаках.fb2 · №70",
+        "url": "https://t.me/books_AgKr/70"
+      },
+      {
+        "title": "16. Смерть в облаках (1991).fb2 · №78",
+        "url": "https://t.me/books_AgKr/78"
+      }
+    ],
+    "aliases": [
+      "Смерть в облаках"
+    ]
   },
   {
     "id": 38,
@@ -304,9 +906,37 @@
     "available": false,
     "telegramFiles": [
       {
-        "title": "Читать в Telegram (FB2)",
+        "title": "Карты на столе.fb2 · №295",
         "url": "https://t.me/books_AgKr/295"
+      },
+      {
+        "title": "19. Карты на столе.fb2 · №2",
+        "url": "https://t.me/books_AgKr/2"
+      },
+      {
+        "title": "19. Карты на стол.fb2 · №71",
+        "url": "https://t.me/books_AgKr/71"
+      },
+      {
+        "title": "3. Карты на стол.fb2 · №144",
+        "url": "https://t.me/books_AgKr/144"
+      },
+      {
+        "title": "3. Карты на столе.fb2 · №153",
+        "url": "https://t.me/books_AgKr/153"
+      },
+      {
+        "title": "2. Карты на столе.fb2 · №276",
+        "url": "https://t.me/books_AgKr/276"
+      },
+      {
+        "title": "2. Карты на стол.fb2 · №277",
+        "url": "https://t.me/books_AgKr/277"
       }
+    ],
+    "aliases": [
+      "Карты на столе",
+      "Карты на стол"
     ]
   },
   {
@@ -315,7 +945,24 @@
     "original": "Murder Is Easy",
     "year": 1939,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "Убить легко.fb2 · №125",
+        "url": "https://t.me/books_AgKr/125"
+      },
+      {
+        "title": "4. Убить легко (1998).fb2 · №142",
+        "url": "https://t.me/books_AgKr/142"
+      },
+      {
+        "title": "4. Убить легко (2009).fb2 · №150",
+        "url": "https://t.me/books_AgKr/150"
+      }
+    ],
+    "aliases": [
+      "Убить легко"
+    ]
   },
   {
     "id": 40,
@@ -324,9 +971,25 @@
     "year": 1939,
     "category": "other",
     "aliases": [
-      "И никого не стало"
+      "И никого не стало",
+      "И тогда никого не осталось",
+      "Десять негритят"
     ],
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "05. И тогда никого не осталось.fb2 · №196",
+        "url": "https://t.me/books_AgKr/196"
+      },
+      {
+        "title": "05. Десять негритят (2016).fb2 · №200",
+        "url": "https://t.me/books_AgKr/200"
+      },
+      {
+        "title": "05. Десять негритят (2009).fb2 · №213",
+        "url": "https://t.me/books_AgKr/213"
+      }
+    ]
   },
   {
     "id": 41,
@@ -335,16 +998,28 @@
     "year": 1944,
     "category": "other",
     "available": false,
-    "rights": {
-      "status": "verified",
-      "source": "Право на размещение заявлено владельцем канала; независимая проверка не проводилась"
-    },
-    "audio": [
+    "telegramFiles": [
       {
-        "title": "Слушать в Telegram · 7:12:45",
-        "url": "https://t.me/books_AgKr/316",
-        "rightsStatus": "verified",
-        "rightsSource": "Заявление владельца канала"
+        "title": "Месть Нофрет.fb2 · №126",
+        "url": "https://t.me/books_AgKr/126"
+      },
+      {
+        "title": "07. Смерть приходит в конце (2016).fb2 · №214",
+        "url": "https://t.me/books_AgKr/214"
+      },
+      {
+        "title": "07. Смерть приходит в конце.fb2 · №225",
+        "url": "https://t.me/books_AgKr/225"
+      }
+    ],
+    "aliases": [
+      "Месть Нофрет",
+      "Смерть приходит в конце"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 7:12:45",
+        "url": "https://t.me/books_AgKr/316"
       }
     ]
   },
@@ -354,7 +1029,21 @@
     "original": "Towards Zero",
     "year": 1944,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "5. Час ноль.fb2 · №146",
+        "url": "https://t.me/books_AgKr/146"
+      },
+      {
+        "title": "5. По направлению к нулю.fb2 · №148",
+        "url": "https://t.me/books_AgKr/148"
+      }
+    ],
+    "aliases": [
+      "Час ноль",
+      "По направлению к нулю"
+    ]
   },
   {
     "id": 43,
@@ -362,7 +1051,25 @@
     "original": "Sparkling Cyanide",
     "year": 1945,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "4. День поминовения (2015).fb2 · №278",
+        "url": "https://t.me/books_AgKr/278"
+      },
+      {
+        "title": "4. День поминовения (2010).fb2 · №280",
+        "url": "https://t.me/books_AgKr/280"
+      },
+      {
+        "title": "4. Сверкающий цианид.fb2 · №282",
+        "url": "https://t.me/books_AgKr/282"
+      }
+    ],
+    "aliases": [
+      "День поминовения",
+      "Сверкающий цианид"
+    ]
   },
   {
     "id": 44,
@@ -370,7 +1077,26 @@
     "original": "Taken at the Flood",
     "year": 1948,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "34. Прилив.fb2 · №18",
+        "url": "https://t.me/books_AgKr/18"
+      },
+      {
+        "title": "34. Унесённый потоком.fb2 · №19",
+        "url": "https://t.me/books_AgKr/19"
+      },
+      {
+        "title": "34. Берег удачи.fb2 · №26",
+        "url": "https://t.me/books_AgKr/26"
+      }
+    ],
+    "aliases": [
+      "Прилив",
+      "Унесённый потоком",
+      "Берег удачи"
+    ]
   },
   {
     "id": 45,
@@ -378,7 +1104,21 @@
     "original": "Crooked House",
     "year": 1949,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "10. Скрюченный домишко.fb2 · №190",
+        "url": "https://t.me/books_AgKr/190"
+      },
+      {
+        "title": "10. Кривой домишко.fb2 · №197",
+        "url": "https://t.me/books_AgKr/197"
+      }
+    ],
+    "aliases": [
+      "Скрюченный домишко",
+      "Кривой домишко"
+    ]
   },
   {
     "id": 46,
@@ -386,7 +1126,24 @@
     "original": "A Murder Is Announced",
     "year": 1950,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "05. Объявлено убийство (1984).fb2 · №248",
+        "url": "https://t.me/books_AgKr/248"
+      },
+      {
+        "title": "05. Объявлено убийство (1997).fb2 · №249",
+        "url": "https://t.me/books_AgKr/249"
+      },
+      {
+        "title": "05. Объявлено убийство (2008).fb2 · №271",
+        "url": "https://t.me/books_AgKr/271"
+      }
+    ],
+    "aliases": [
+      "Объявлено убийство"
+    ]
   },
   {
     "id": 47,
@@ -394,7 +1151,25 @@
     "original": "They Came to Baghdad",
     "year": 1951,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "11. Багдадская встреча (2009).fb2 · №191",
+        "url": "https://t.me/books_AgKr/191"
+      },
+      {
+        "title": "11. Багдадская встреча (2016).fb2 · №208",
+        "url": "https://t.me/books_AgKr/208"
+      },
+      {
+        "title": "11. Багдадские встречи.fb2 · №209",
+        "url": "https://t.me/books_AgKr/209"
+      }
+    ],
+    "aliases": [
+      "Багдадская встреча",
+      "Багдадские встречи"
+    ]
   },
   {
     "id": 48,
@@ -402,7 +1177,21 @@
     "original": "Mrs McGinty's Dead",
     "year": 1952,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "35 Миссис Макгинти с жизнью рассталась.fb2 · №12",
+        "url": "https://t.me/books_AgKr/12"
+      },
+      {
+        "title": "35. Смерть мисс Мак-Джинти.fb2 · №13",
+        "url": "https://t.me/books_AgKr/13"
+      }
+    ],
+    "aliases": [
+      "Миссис Макгинти с жизнью рассталась",
+      "Смерть мисс Мак-Джинти"
+    ]
   },
   {
     "id": 49,
@@ -411,9 +1200,20 @@
     "year": 1952,
     "category": "marple",
     "aliases": [
-      "Фокус с зеркалами"
+      "Фокус с зеркалами",
+      "Игра зеркал"
     ],
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "06. Игра зеркал.fb2 · №272",
+        "url": "https://t.me/books_AgKr/272"
+      },
+      {
+        "title": "06. Фокус с зеркалами.fb2 · №273",
+        "url": "https://t.me/books_AgKr/273"
+      }
+    ]
   },
   {
     "id": 50,
@@ -421,7 +1221,16 @@
     "original": "A Pocket Full of Rye",
     "year": 1953,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "07. Зернышки в кармане.fb2 · №274",
+        "url": "https://t.me/books_AgKr/274"
+      }
+    ],
+    "aliases": [
+      "Зернышки в кармане"
+    ]
   },
   {
     "id": 51,
@@ -429,7 +1238,24 @@
     "original": "After the Funeral",
     "year": 1953,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "36. После похорон (1990).fb2 · №14",
+        "url": "https://t.me/books_AgKr/14"
+      },
+      {
+        "title": "36. После похорон (2008).fb2 · №65",
+        "url": "https://t.me/books_AgKr/65"
+      },
+      {
+        "title": "36. После похорон (2017).fb2 · №66",
+        "url": "https://t.me/books_AgKr/66"
+      }
+    ],
+    "aliases": [
+      "После похорон"
+    ]
   },
   {
     "id": 52,
@@ -437,7 +1263,31 @@
     "original": "Destination Unknown",
     "year": 1954,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "13 Место назначения неизвестно 2015.fb2 · №189",
+        "url": "https://t.me/books_AgKr/189"
+      },
+      {
+        "title": "13 Место назначения неизвестно 2009.fb2 · №192",
+        "url": "https://t.me/books_AgKr/192"
+      },
+      {
+        "title": "13 Место назначения неизвестно 1996.fb2 · №193",
+        "url": "https://t.me/books_AgKr/193"
+      },
+      {
+        "title": "13 Место назначения неизвестно 1994.fb2 · №199",
+        "url": "https://t.me/books_AgKr/199"
+      }
+    ],
+    "aliases": [
+      "Место назначения неизвестно 2015",
+      "Место назначения неизвестно 2009",
+      "Место назначения неизвестно 1996",
+      "Место назначения неизвестно 1994"
+    ]
   },
   {
     "id": 53,
@@ -445,7 +1295,21 @@
     "original": "Hickory Dickory Dock",
     "year": 1955,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "37. Хикори-дикори.fb2 · №55",
+        "url": "https://t.me/books_AgKr/55"
+      },
+      {
+        "title": "37. Хикори, дикори, док....fb2 · №67",
+        "url": "https://t.me/books_AgKr/67"
+      }
+    ],
+    "aliases": [
+      "Хикори-дикори",
+      "Хикори, дикори, док..."
+    ]
   },
   {
     "id": 54,
@@ -453,7 +1317,21 @@
     "original": "Dead Man's Folly",
     "year": 1956,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "38. Каприз.fb2 · №47",
+        "url": "https://t.me/books_AgKr/47"
+      },
+      {
+        "title": "38. Причуда мертвеца.fb2 · №48",
+        "url": "https://t.me/books_AgKr/48"
+      }
+    ],
+    "aliases": [
+      "Каприз",
+      "Причуда мертвеца"
+    ]
   },
   {
     "id": 55,
@@ -461,7 +1339,30 @@
     "original": "4.50 from Paddington",
     "year": 1957,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "10. В 4.50 с вокзала Паддингтон (2015).fb2 · №254",
+        "url": "https://t.me/books_AgKr/254"
+      },
+      {
+        "title": "10. В 4.50 с вокзала Паддингтон (2008).fb2 · №257",
+        "url": "https://t.me/books_AgKr/257"
+      },
+      {
+        "title": "10. В 4.50 из Паддингтона.fb2 · №261",
+        "url": "https://t.me/books_AgKr/261"
+      },
+      {
+        "title": "10. В 16.50 от Паддингтона.fb2 · №267",
+        "url": "https://t.me/books_AgKr/267"
+      }
+    ],
+    "aliases": [
+      "В 4.50 с вокзала Паддингтон",
+      "В 4.50 из Паддингтона",
+      "В 16.50 от Паддингтона"
+    ]
   },
   {
     "id": 56,
@@ -469,7 +1370,25 @@
     "original": "Ordeal by Innocence",
     "year": 1958,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "15. Горе невинным (2009).fb2 · №187",
+        "url": "https://t.me/books_AgKr/187"
+      },
+      {
+        "title": "15. Испытание невиновностью.fb2 · №210",
+        "url": "https://t.me/books_AgKr/210"
+      },
+      {
+        "title": "15. Горе невинным (2017).fb2 · №218",
+        "url": "https://t.me/books_AgKr/218"
+      }
+    ],
+    "aliases": [
+      "Горе невинным",
+      "Испытание невиновностью"
+    ]
   },
   {
     "id": 57,
@@ -477,7 +1396,24 @@
     "original": "Cat Among the Pigeons",
     "year": 1959,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "39. Кошка среди голубей (2015).fb2 · №27",
+        "url": "https://t.me/books_AgKr/27"
+      },
+      {
+        "title": "39. Кошка среди голубей.fb2 · №28",
+        "url": "https://t.me/books_AgKr/28"
+      },
+      {
+        "title": "39. Кошка среди голубей (2008).fb2 · №39",
+        "url": "https://t.me/books_AgKr/39"
+      }
+    ],
+    "aliases": [
+      "Кошка среди голубей"
+    ]
   },
   {
     "id": 58,
@@ -485,7 +1421,20 @@
     "original": "The Pale Horse",
     "year": 1961,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "16. Вилла «Белый конь» (2018).fb2 · №202",
+        "url": "https://t.me/books_AgKr/202"
+      },
+      {
+        "title": "16. Вилла «Белый конь».fb2 · №203",
+        "url": "https://t.me/books_AgKr/203"
+      }
+    ],
+    "aliases": [
+      "Вилла «Белый конь»"
+    ]
   },
   {
     "id": 59,
@@ -493,7 +1442,31 @@
     "original": "The Mirror Crack'd from Side to Side",
     "year": 1962,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "11. Зеркало треснуло.fb2 · №243",
+        "url": "https://t.me/books_AgKr/243"
+      },
+      {
+        "title": "11. Разбилось зеркало, звеня….fb2 · №244",
+        "url": "https://t.me/books_AgKr/244"
+      },
+      {
+        "title": "11. …И в трещинах зеркальный круг.fb2 · №251",
+        "url": "https://t.me/books_AgKr/251"
+      },
+      {
+        "title": "11. Треснувшее зеркало.fb2 · №258",
+        "url": "https://t.me/books_AgKr/258"
+      }
+    ],
+    "aliases": [
+      "Зеркало треснуло",
+      "Разбилось зеркало, звеня…",
+      "…И в трещинах зеркальный круг",
+      "Треснувшее зеркало"
+    ]
   },
   {
     "id": 60,
@@ -501,7 +1474,20 @@
     "original": "The Clocks",
     "year": 1963,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "40. Часы (2008).fb2 · №20",
+        "url": "https://t.me/books_AgKr/20"
+      },
+      {
+        "title": "40. Часы.fb2 · №21",
+        "url": "https://t.me/books_AgKr/21"
+      }
+    ],
+    "aliases": [
+      "Часы"
+    ]
   },
   {
     "id": 61,
@@ -509,7 +1495,20 @@
     "original": "A Caribbean Mystery",
     "year": 1964,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "12. Карибская тайна (2008).fb2 · №250",
+        "url": "https://t.me/books_AgKr/250"
+      },
+      {
+        "title": "12. Карибская тайна (1990).fb2 · №252",
+        "url": "https://t.me/books_AgKr/252"
+      }
+    ],
+    "aliases": [
+      "Карибская тайна"
+    ]
   },
   {
     "id": 62,
@@ -517,7 +1516,20 @@
     "original": "At Bertram's Hotel",
     "year": 1965,
     "category": "marple",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "13. Отель «Бертрам» (2009).fb2 · №246",
+        "url": "https://t.me/books_AgKr/246"
+      },
+      {
+        "title": "13. Отель «Бертрам» (2004).fb2 · №247",
+        "url": "https://t.me/books_AgKr/247"
+      }
+    ],
+    "aliases": [
+      "Отель «Бертрам»"
+    ]
   },
   {
     "id": 63,
@@ -525,7 +1537,21 @@
     "original": "Third Girl",
     "year": 1966,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "41. Третья.fb2 · №68",
+        "url": "https://t.me/books_AgKr/68"
+      },
+      {
+        "title": "41. Третья девушка.fb2 · №74",
+        "url": "https://t.me/books_AgKr/74"
+      }
+    ],
+    "aliases": [
+      "Третья",
+      "Третья девушка"
+    ]
   },
   {
     "id": 64,
@@ -533,7 +1559,21 @@
     "original": "Endless Night",
     "year": 1967,
     "category": "other",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "17. Ночная тьма.fb2 · №226",
+        "url": "https://t.me/books_AgKr/226"
+      },
+      {
+        "title": "17. Ночь без конца.fb2 · №227",
+        "url": "https://t.me/books_AgKr/227"
+      }
+    ],
+    "aliases": [
+      "Ночная тьма",
+      "Ночь без конца"
+    ]
   },
   {
     "id": 65,
@@ -541,7 +1581,21 @@
     "original": "Elephants Can Remember",
     "year": 1972,
     "category": "poirot",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "43. Слоны помнят все.fb2 · №57",
+        "url": "https://t.me/books_AgKr/57"
+      },
+      {
+        "title": "43. Слоны умеют помнить.fb2 · №58",
+        "url": "https://t.me/books_AgKr/58"
+      }
+    ],
+    "aliases": [
+      "Слоны помнят все",
+      "Слоны умеют помнить"
+    ]
   },
   {
     "id": 66,
@@ -549,7 +1603,20 @@
     "original": "Postern of Fate",
     "year": 1973,
     "category": "tommy",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "5. Врата судьбы (2017).fb2 · №134",
+        "url": "https://t.me/books_AgKr/134"
+      },
+      {
+        "title": "5. Врата судьбы (2008).fb2 · №139",
+        "url": "https://t.me/books_AgKr/139"
+      }
+    ],
+    "aliases": [
+      "Врата судьбы"
+    ]
   },
   {
     "id": 67,
@@ -557,7 +1624,25 @@
     "original": "Giant's Bread",
     "year": 1930,
     "category": "westmacott",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "01. Хлеб великанов (2006).fb2 · №205",
+        "url": "https://t.me/books_AgKr/205"
+      },
+      {
+        "title": "01. Хлеб великанов (2018).fb2 · №206",
+        "url": "https://t.me/books_AgKr/206"
+      },
+      {
+        "title": "01. Хлеб Гиганта.fb2 · №219",
+        "url": "https://t.me/books_AgKr/219"
+      }
+    ],
+    "aliases": [
+      "Хлеб великанов",
+      "Хлеб Гиганта"
+    ]
   },
   {
     "id": 68,
@@ -565,7 +1650,46 @@
     "original": "Unfinished Portrait",
     "year": 1934,
     "category": "westmacott",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "03. Неоконченный портрет (2018).fb2 · №212",
+        "url": "https://t.me/books_AgKr/212"
+      },
+      {
+        "title": "03. Неоконченный портрет (1993).fb2 · №220",
+        "url": "https://t.me/books_AgKr/220"
+      }
+    ],
+    "aliases": [
+      "Неоконченный портрет"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Часть 1 · 1:43:24",
+        "url": "https://t.me/books_AgKr/322"
+      },
+      {
+        "title": "Часть 2 · 2:08:24",
+        "url": "https://t.me/books_AgKr/323"
+      },
+      {
+        "title": "Часть 3 · 2:01:29",
+        "url": "https://t.me/books_AgKr/324"
+      },
+      {
+        "title": "Часть 4 · 1:20:27",
+        "url": "https://t.me/books_AgKr/325"
+      },
+      {
+        "title": "Часть 5 · 1:40:22",
+        "url": "https://t.me/books_AgKr/326"
+      },
+      {
+        "title": "Часть 6 · 1:42:10",
+        "url": "https://t.me/books_AgKr/327"
+      }
+    ]
   },
   {
     "id": 69,
@@ -573,7 +1697,21 @@
     "original": "Absent in the Spring",
     "year": 1944,
     "category": "westmacott",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "06. Пропавшая весной.fb2 · №184",
+        "url": "https://t.me/books_AgKr/184"
+      },
+      {
+        "title": "06. Разлука весной.fb2 · №185",
+        "url": "https://t.me/books_AgKr/185"
+      }
+    ],
+    "aliases": [
+      "Пропавшая весной",
+      "Разлука весной"
+    ]
   },
   {
     "id": 70,
@@ -581,7 +1719,38 @@
     "original": "The Rose and the Yew Tree",
     "year": 1948,
     "category": "westmacott",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "09. Роза и тис (2018).fb2 · №207",
+        "url": "https://t.me/books_AgKr/207"
+      },
+      {
+        "title": "09. Роза и тис (2000).fb2 · №217",
+        "url": "https://t.me/books_AgKr/217"
+      }
+    ],
+    "aliases": [
+      "Роза и тис"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Часть 1 · 1:49:35",
+        "url": "https://t.me/books_AgKr/318"
+      },
+      {
+        "title": "Часть 2 · 1:45:05",
+        "url": "https://t.me/books_AgKr/319"
+      },
+      {
+        "title": "Часть 3 · 1:51:12",
+        "url": "https://t.me/books_AgKr/320"
+      },
+      {
+        "title": "Часть 4 · 2:38:40",
+        "url": "https://t.me/books_AgKr/321"
+      }
+    ]
   },
   {
     "id": 71,
@@ -589,7 +1758,21 @@
     "original": "A Daughter's a Daughter",
     "year": 1952,
     "category": "westmacott",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "12. Дочь есть дочь.fb2 · №198",
+        "url": "https://t.me/books_AgKr/198"
+      },
+      {
+        "title": "12. Благие намерения.fb2 · №201",
+        "url": "https://t.me/books_AgKr/201"
+      }
+    ],
+    "aliases": [
+      "Дочь есть дочь",
+      "Благие намерения"
+    ]
   },
   {
     "id": 72,
@@ -597,7 +1780,20 @@
     "original": "The Burden",
     "year": 1956,
     "category": "westmacott",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "14. Бремя любви (2018).fb2 · №186",
+        "url": "https://t.me/books_AgKr/186"
+      },
+      {
+        "title": "14. Бремя любви (2000).fb2 · №188",
+        "url": "https://t.me/books_AgKr/188"
+      }
+    ],
+    "aliases": [
+      "Бремя любви"
+    ]
   },
   {
     "id": 73,
@@ -609,6 +1805,12 @@
     "aliases": [
       "Приключения Звезды Запада",
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 53:03",
+        "url": "https://t.me/books_AgKr/300"
+      }
     ]
   },
   {
@@ -620,6 +1822,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 33:13",
+        "url": "https://t.me/books_AgKr/301"
+      }
     ]
   },
   {
@@ -631,6 +1839,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 33:38",
+        "url": "https://t.me/books_AgKr/302"
+      }
     ]
   },
   {
@@ -642,6 +1856,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 30:42",
+        "url": "https://t.me/books_AgKr/303"
+      }
     ]
   },
   {
@@ -653,6 +1873,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 24:14",
+        "url": "https://t.me/books_AgKr/304"
+      }
     ]
   },
   {
@@ -664,6 +1890,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 37:16",
+        "url": "https://t.me/books_AgKr/305"
+      }
     ]
   },
   {
@@ -675,6 +1907,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 35:16",
+        "url": "https://t.me/books_AgKr/306"
+      }
     ]
   },
   {
@@ -686,6 +1924,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 44:23",
+        "url": "https://t.me/books_AgKr/307"
+      }
     ]
   },
   {
@@ -697,6 +1941,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 34:17",
+        "url": "https://t.me/books_AgKr/308"
+      }
     ]
   },
   {
@@ -708,6 +1958,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 24:38",
+        "url": "https://t.me/books_AgKr/309"
+      }
     ]
   },
   {
@@ -719,6 +1975,12 @@
     "available": false,
     "aliases": [
       "Эркюль Пуаро"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 22:12",
+        "url": "https://t.me/books_AgKr/311"
+      }
     ]
   },
   {
@@ -731,6 +1993,12 @@
     "aliases": [
       "Эркюль Пуаро",
       "Плимутский экспресс"
+    ],
+    "telegramAudio": [
+      {
+        "title": "Слушать · 34:11",
+        "url": "https://t.me/books_AgKr/312"
+      }
     ]
   },
   {
@@ -763,7 +2031,16 @@
     "original": "Spider's Web",
     "year": 1954,
     "category": "plays",
-    "available": false
+    "available": false,
+    "telegramFiles": [
+      {
+        "title": "20. Паутина.fb2 · №222",
+        "url": "https://t.me/books_AgKr/222"
+      }
+    ],
+    "aliases": [
+      "Паутина"
+    ]
   },
   {
     "id": 89,
@@ -777,14 +2054,1069 @@
     "id": 90,
     "title": "Вся Агата Кристи в одном томе",
     "original": "Электронное собрание произведений",
-    "category": "other",
+    "category": "collections",
     "available": false,
-    "description": "Сборник EPUB, опубликованный 13 апреля 2025 года. 19,8 МБ. Содержание отдельных произведений внутри файла пока не сверено.",
+    "description": "Собрание в двух форматах: EPUB и FB2. Оглавление каждого файла отдельно не проверялось.",
     "telegramFiles": [
       {
-        "title": "Открыть собрание (EPUB)",
+        "title": "Вся Агата Кристи в одном томе.epub · №297",
         "url": "https://t.me/books_AgKr/297"
+      },
+      {
+        "title": "Вся Агата Кристи в одном томе.fb2 · №113",
+        "url": "https://t.me/books_AgKr/113"
       }
+    ],
+    "aliases": [
+      "Вся Агата Кристи в одном томе"
+    ]
+  },
+  {
+    "id": 91,
+    "title": "Зеркало покойника",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "24.3. Зеркало покойника.fb2 · №8",
+        "url": "https://t.me/books_AgKr/8"
+      },
+      {
+        "title": "4. Зеркало покойника.fb2 · №235",
+        "url": "https://t.me/books_AgKr/235"
+      },
+      {
+        "title": "4. Разбитое зеркало.fb2 · №236",
+        "url": "https://t.me/books_AgKr/236"
+      }
+    ],
+    "aliases": [
+      "Зеркало покойника",
+      "Разбитое зеркало"
+    ]
+  },
+  {
+    "id": 92,
+    "title": "Убийство в проходном дворе",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "24.1. Убийство в Каретном ряду.fb2 · №15",
+        "url": "https://t.me/books_AgKr/15"
+      },
+      {
+        "title": "24.1. Убийство в проходном дворе.fb2 · №16",
+        "url": "https://t.me/books_AgKr/16"
+      }
+    ],
+    "aliases": [
+      "Убийство в Каретном ряду",
+      "Убийство в проходном дворе"
+    ]
+  },
+  {
+    "id": 93,
+    "title": "Убийство в проходном дворе (издание 2015)",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "24. Убийство в проходном дворе (2015).fb2 · №22",
+        "url": "https://t.me/books_AgKr/22"
+      }
+    ],
+    "aliases": [
+      "Убийство в проходном дворе"
+    ]
+  },
+  {
+    "id": 94,
+    "title": "Подвиги Геракла",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "33. Подвиги Геракла (2017).fb2 · №37",
+        "url": "https://t.me/books_AgKr/37"
+      },
+      {
+        "title": "33. Подвиги Геракла (2001).fb2 · №54",
+        "url": "https://t.me/books_AgKr/54"
+      },
+      {
+        "title": "33. Подвиги Геракла (1992).fb2 · №73",
+        "url": "https://t.me/books_AgKr/73"
+      }
+    ],
+    "aliases": [
+      "Подвиги Геракла"
+    ]
+  },
+  {
+    "id": 95,
+    "title": "Эркюль Пуаро и путаница в Гриншоре",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "38 Эркюль Пуаро и Путаница в Гриншоре.fb2 · №38",
+        "url": "https://t.me/books_AgKr/38"
+      }
+    ],
+    "aliases": [
+      "Эркюль Пуаро и Путаница в Гриншоре"
+    ]
+  },
+  {
+    "id": 96,
+    "title": "Сон",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "21. Сон.fb2 · №43",
+        "url": "https://t.me/books_AgKr/43"
+      }
+    ],
+    "aliases": [
+      "Сон"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Жёлтый ирис",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "22. Желтый ирис.fb2 · №44",
+        "url": "https://t.me/books_AgKr/44"
+      }
+    ],
+    "aliases": [
+      "Желтый ирис"
+    ]
+  },
+  {
+    "id": 98,
+    "title": "Похищение премьер-министра (сборник)",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "44 Похищение премьер министра сборник.fb2 · №49",
+        "url": "https://t.me/books_AgKr/49"
+      }
+    ],
+    "aliases": [
+      "Похищение премьер министра сборник"
+    ]
+  },
+  {
+    "id": 99,
+    "title": "Чёрная смородина",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "29. Чёрная смородина.fb2 · №63",
+        "url": "https://t.me/books_AgKr/63"
+      }
+    ],
+    "aliases": [
+      "Чёрная смородина"
+    ]
+  },
+  {
+    "id": 100,
+    "title": "Пуаро ведёт следствие",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "04. Пуаро ведёт следствие (2016).fb2 · №88",
+        "url": "https://t.me/books_AgKr/88"
+      },
+      {
+        "title": "04. Пуаро ведёт следствие (1999).fb2 · №91",
+        "url": "https://t.me/books_AgKr/91"
+      }
+    ],
+    "aliases": [
+      "Пуаро ведёт следствие"
+    ]
+  },
+  {
+    "id": 101,
+    "title": "Неудачник",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "05. Неудачник.fb2 · №89",
+        "url": "https://t.me/books_AgKr/89"
+      }
+    ],
+    "aliases": [
+      "Неудачник"
+    ]
+  },
+  {
+    "id": 102,
+    "title": "Собака, которая не лает",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "05. Собака, которая не лает.fb2 · №90",
+        "url": "https://t.me/books_AgKr/90"
+      }
+    ],
+    "aliases": [
+      "Собака, которая не лает"
+    ]
+  },
+  {
+    "id": 103,
+    "title": "Похищение королевского рубина",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "03. Похищение королевского рубина.fb2 · №95",
+        "url": "https://t.me/books_AgKr/95"
+      }
+    ],
+    "aliases": [
+      "Похищение королевского рубина"
+    ]
+  },
+  {
+    "id": 104,
+    "title": "Приключение рождественского пудинга",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "03 Приключение рождественского пудинга.fb2 · №96",
+        "url": "https://t.me/books_AgKr/96"
+      },
+      {
+        "title": "Приключения рождественского пудинга.fb2 · №118",
+        "url": "https://t.me/books_AgKr/118"
+      }
+    ],
+    "aliases": [
+      "Приключение рождественского пудинга",
+      "Приключения рождественского пудинга"
+    ]
+  },
+  {
+    "id": 105,
+    "title": "Сердце огня",
+    "original": "",
+    "category": "poirot",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "08. Сердце огня.fb2 · №103",
+        "url": "https://t.me/books_AgKr/103"
+      }
+    ],
+    "aliases": [
+      "Сердце огня"
+    ]
+  },
+  {
+    "id": 106,
+    "title": "Второй удар гонга",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "11. Второй удар гонга.fb2 · №107",
+        "url": "https://t.me/books_AgKr/107"
+      },
+      {
+        "title": "Второй удар гонга (2021).fb2 · №121",
+        "url": "https://t.me/books_AgKr/121"
+      },
+      {
+        "title": "Второй удар гонга.fb2 · №128",
+        "url": "https://t.me/books_AgKr/128"
+      }
+    ],
+    "aliases": [
+      "Второй удар гонга"
+    ]
+  },
+  {
+    "id": 107,
+    "title": "Тайна испанского сундука",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "12. Тайна испанского сундука.fb2 · №108",
+        "url": "https://t.me/books_AgKr/108"
+      }
+    ],
+    "aliases": [
+      "Тайна испанского сундука"
+    ]
+  },
+  {
+    "id": 108,
+    "title": "Тайна трёх четвертей",
+    "original": "",
+    "category": "continuations",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "3. Тайна трех четвертей.fb2 · №110",
+        "url": "https://t.me/books_AgKr/110"
+      }
+    ],
+    "aliases": [
+      "Тайна трех четвертей"
+    ]
+  },
+  {
+    "id": 109,
+    "title": "Эркюль Пуаро и шкатулка с секретом",
+    "original": "",
+    "category": "continuations",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "2 Эркюль Пуаро и Шкатулка с секретом.fb2 · №111",
+        "url": "https://t.me/books_AgKr/111"
+      }
+    ],
+    "aliases": [
+      "Эркюль Пуаро и Шкатулка с секретом"
+    ]
+  },
+  {
+    "id": 110,
+    "title": "Эркюль Пуаро и убийства под монограммой",
+    "original": "",
+    "category": "continuations",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "1 Эркюль Пуаро и Убийства под монограммой.fb2 · №112",
+        "url": "https://t.me/books_AgKr/112"
+      }
+    ],
+    "aliases": [
+      "Эркюль Пуаро и Убийства под монограммой"
+    ]
+  },
+  {
+    "id": 111,
+    "title": "Знаменитые расследования мисс Марпл в одном томе",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Знаменитые расследования мисс Марпл в одном томе.fb2 · №114",
+        "url": "https://t.me/books_AgKr/114"
+      }
+    ],
+    "aliases": [
+      "Знаменитые расследования мисс Марпл в одном томе"
+    ]
+  },
+  {
+    "id": 112,
+    "title": "Изумруд раджи",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Изумруд раджи (2009).fb2 · №115",
+        "url": "https://t.me/books_AgKr/115"
+      },
+      {
+        "title": "Изумруд раджи (2015).fb2 · №116",
+        "url": "https://t.me/books_AgKr/116"
+      }
+    ],
+    "aliases": [
+      "Изумруд раджи"
+    ]
+  },
+  {
+    "id": 113,
+    "title": "Смертельная любовь",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Смертельная любовь.fb2 · №117",
+        "url": "https://t.me/books_AgKr/117"
+      }
+    ],
+    "aliases": [
+      "Смертельная любовь"
+    ]
+  },
+  {
+    "id": 114,
+    "title": "Последний сеанс",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Последний сеанс.fb2 · №119",
+        "url": "https://t.me/books_AgKr/119"
+      }
+    ],
+    "aliases": [
+      "Последний сеанс"
+    ]
+  },
+  {
+    "id": 115,
+    "title": "Вся мисс Марпл в одном томе",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Вся Мисс Марпл в одном томе.fb2 · №120",
+        "url": "https://t.me/books_AgKr/120"
+      }
+    ],
+    "aliases": [
+      "Вся Мисс Марпл в одном томе"
+    ]
+  },
+  {
+    "id": 116,
+    "title": "Чисто летнее преступление",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Чисто летнее преступление.fb2 · №122",
+        "url": "https://t.me/books_AgKr/122"
+      }
+    ],
+    "aliases": [
+      "Чисто летнее преступление"
+    ]
+  },
+  {
+    "id": 117,
+    "title": "Доколе длится свет",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Доколе длится свет.fb2 · №123",
+        "url": "https://t.me/books_AgKr/123"
+      }
+    ],
+    "aliases": [
+      "Доколе длится свет"
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Детективные романы и повести",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Детективные романы и повести.fb2 · №124",
+        "url": "https://t.me/books_AgKr/124"
+      }
+    ],
+    "aliases": [
+      "Детективные романы и повести"
+    ]
+  },
+  {
+    "id": 119,
+    "title": "Убийство в разгар зимы",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Убийство в разгар зимы.fb2 · №127",
+        "url": "https://t.me/books_AgKr/127"
+      }
+    ],
+    "aliases": [
+      "Убийство в разгар зимы"
+    ]
+  },
+  {
+    "id": 120,
+    "title": "Знаменитые расследования Эркюля Пуаро в одном томе",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Знаменитые расследования Эркюля Пуаро в одном томе.fb2 · №129",
+        "url": "https://t.me/books_AgKr/129"
+      }
+    ],
+    "aliases": [
+      "Знаменитые расследования Эркюля Пуаро в одном томе"
+    ]
+  },
+  {
+    "id": 121,
+    "title": "Партнёры по преступлению",
+    "original": "",
+    "category": "tommy",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "2. Партнёры по преступлению (2016).fb2 · №140",
+        "url": "https://t.me/books_AgKr/140"
+      },
+      {
+        "title": "2. Партнёры по преступлению (2008).fb2 · №141",
+        "url": "https://t.me/books_AgKr/141"
+      }
+    ],
+    "aliases": [
+      "Партнёры по преступлению"
+    ]
+  },
+  {
+    "id": 122,
+    "title": "Собрание сочинений — 25 томов (28 файлов)",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Том 01.fb2 · №183",
+        "url": "https://t.me/books_AgKr/183"
+      },
+      {
+        "title": "Том 02.fb2 · №182",
+        "url": "https://t.me/books_AgKr/182"
+      },
+      {
+        "title": "Том 03.fb2 · №173",
+        "url": "https://t.me/books_AgKr/173"
+      },
+      {
+        "title": "Том 04.fb2 · №172",
+        "url": "https://t.me/books_AgKr/172"
+      },
+      {
+        "title": "Том 05.fb2 · №169",
+        "url": "https://t.me/books_AgKr/169"
+      },
+      {
+        "title": "Том 06.fb2 · №178",
+        "url": "https://t.me/books_AgKr/178"
+      },
+      {
+        "title": "Том 07.fb2 · №165",
+        "url": "https://t.me/books_AgKr/165"
+      },
+      {
+        "title": "Том 08.fb2 · №163",
+        "url": "https://t.me/books_AgKr/163"
+      },
+      {
+        "title": "Том 09.fb2 · №179",
+        "url": "https://t.me/books_AgKr/179"
+      },
+      {
+        "title": "Том 10.fb2 · №175",
+        "url": "https://t.me/books_AgKr/175"
+      },
+      {
+        "title": "Том 11.fb2 · №156",
+        "url": "https://t.me/books_AgKr/156"
+      },
+      {
+        "title": "Том 12.fb2 · №160",
+        "url": "https://t.me/books_AgKr/160"
+      },
+      {
+        "title": "Том 13.fb2 · №157",
+        "url": "https://t.me/books_AgKr/157"
+      },
+      {
+        "title": "Том 14.fb2 · №170",
+        "url": "https://t.me/books_AgKr/170"
+      },
+      {
+        "title": "Том 15.fb2 · №158",
+        "url": "https://t.me/books_AgKr/158"
+      },
+      {
+        "title": "Том 16.fb2 · №159",
+        "url": "https://t.me/books_AgKr/159"
+      },
+      {
+        "title": "Том 17.fb2 · №162",
+        "url": "https://t.me/books_AgKr/162"
+      },
+      {
+        "title": "Том 18.fb2 · №180",
+        "url": "https://t.me/books_AgKr/180"
+      },
+      {
+        "title": "Том 19.fb2 · №176",
+        "url": "https://t.me/books_AgKr/176"
+      },
+      {
+        "title": "Том 20-1.fb2 · №166",
+        "url": "https://t.me/books_AgKr/166"
+      },
+      {
+        "title": "Том 20-2.fb2 · №164",
+        "url": "https://t.me/books_AgKr/164"
+      },
+      {
+        "title": "Том 20-3.fb2 · №177",
+        "url": "https://t.me/books_AgKr/177"
+      },
+      {
+        "title": "Том 20-4.fb2 · №171",
+        "url": "https://t.me/books_AgKr/171"
+      },
+      {
+        "title": "Том 21.fb2 · №161",
+        "url": "https://t.me/books_AgKr/161"
+      },
+      {
+        "title": "Том 22.fb2 · №181",
+        "url": "https://t.me/books_AgKr/181"
+      },
+      {
+        "title": "Том 23.fb2 · №174",
+        "url": "https://t.me/books_AgKr/174"
+      },
+      {
+        "title": "Том 24 (пьесы).fb2 · №167",
+        "url": "https://t.me/books_AgKr/167"
+      },
+      {
+        "title": "Том 25 (пьесы).fb2 · №168",
+        "url": "https://t.me/books_AgKr/168"
+      }
+    ],
+    "aliases": [
+      "Том 01",
+      "Том 02",
+      "Том 03",
+      "Том 04",
+      "Том 05",
+      "Том 06",
+      "Том 07",
+      "Том 08",
+      "Том 09",
+      "Том 10",
+      "Том 11",
+      "Том 12",
+      "Том 13",
+      "Том 14",
+      "Том 15",
+      "Том 16",
+      "Том 17",
+      "Том 18",
+      "Том 19",
+      "Том 20-1",
+      "Том 20-2",
+      "Том 20-3",
+      "Том 20-4",
+      "Том 21",
+      "Том 22",
+      "Том 23",
+      "Том 24 (пьесы)",
+      "Том 25 (пьесы)"
+    ]
+  },
+  {
+    "id": 123,
+    "title": "Расскажи, как живёшь",
+    "original": "",
+    "category": "nonfiction",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "08. Расскажи мне, как живешь.fb2 · №215",
+        "url": "https://t.me/books_AgKr/215"
+      },
+      {
+        "title": "08. Расскажи, как живёшь.fb2 · №216",
+        "url": "https://t.me/books_AgKr/216"
+      }
+    ],
+    "aliases": [
+      "Расскажи мне, как живешь",
+      "Расскажи, как живёшь"
+    ]
+  },
+  {
+    "id": 124,
+    "title": "Нежданный гость",
+    "original": "",
+    "category": "plays",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "19. Нежданный гость.fb2 · №221",
+        "url": "https://t.me/books_AgKr/221"
+      }
+    ],
+    "aliases": [
+      "Нежданный гость"
+    ]
+  },
+  {
+    "id": 125,
+    "title": "Три слепых мышонка",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Три слепых мышонка.fb2 · №223",
+        "url": "https://t.me/books_AgKr/223"
+      }
+    ],
+    "aliases": [
+      "Три слепых мышонка"
+    ]
+  },
+  {
+    "id": 126,
+    "title": "Расследует Паркер Пайн",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Расследует Паркер Пайн.fb2 · №229",
+        "url": "https://t.me/books_AgKr/229"
+      },
+      {
+        "title": "Мистер Паркер Пайн.fb2 · №230",
+        "url": "https://t.me/books_AgKr/230"
+      },
+      {
+        "title": "Мистер Паркер Пайн мастер счастья.fb2 · №231",
+        "url": "https://t.me/books_AgKr/231"
+      }
+    ],
+    "aliases": [
+      "Расследует Паркер Пайн",
+      "Мистер Паркер Пайн",
+      "Мистер Паркер Пайн мастер счастья"
+    ]
+  },
+  {
+    "id": 127,
+    "title": "Таинственный мистер Кин",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "1. Таинственный мистер Кин (2014).fb2 · №232",
+        "url": "https://t.me/books_AgKr/232"
+      },
+      {
+        "title": "1. Таинственный мистер Кин (2019).fb2 · №239",
+        "url": "https://t.me/books_AgKr/239"
+      }
+    ],
+    "aliases": [
+      "Таинственный мистер Кин"
+    ]
+  },
+  {
+    "id": 128,
+    "title": "Чайный сервиз «Арлекин»",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "5. Сервиз «Арлекин».fb2 · №233",
+        "url": "https://t.me/books_AgKr/233"
+      },
+      {
+        "title": "5. Чайный сервиз «Арлекин».fb2 · №234",
+        "url": "https://t.me/books_AgKr/234"
+      }
+    ],
+    "aliases": [
+      "Сервиз «Арлекин»",
+      "Чайный сервиз «Арлекин»"
+    ]
+  },
+  {
+    "id": 129,
+    "title": "Дело о любви",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "2. Дело о любви.fb2 · №240",
+        "url": "https://t.me/books_AgKr/240"
+      }
+    ],
+    "aliases": [
+      "Дело о любви"
+    ]
+  },
+  {
+    "id": 130,
+    "title": "Любовные перипетии",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "2. Любовные перипетии.fb2 · №241",
+        "url": "https://t.me/books_AgKr/241"
+      }
+    ],
+    "aliases": [
+      "Любовные перипетии"
+    ]
+  },
+  {
+    "id": 131,
+    "title": "Любовный детектив",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "2. Любовный детектив.fb2 · №242",
+        "url": "https://t.me/books_AgKr/242"
+      }
+    ],
+    "aliases": [
+      "Любовный детектив"
+    ]
+  },
+  {
+    "id": 132,
+    "title": "Тринадцать загадочных случаев",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "02 Тринадцать загадочных случаев 2008.fb2 · №263",
+        "url": "https://t.me/books_AgKr/263"
+      },
+      {
+        "title": "02 Тринадцать загадочных случаев 2016.fb2 · №264",
+        "url": "https://t.me/books_AgKr/264"
+      }
+    ],
+    "aliases": [
+      "Тринадцать загадочных случаев 2008",
+      "Тринадцать загадочных случаев 2016"
+    ]
+  },
+  {
+    "id": 133,
+    "title": "Дело смотрительницы (сборник)",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "08. Дело смотрительницы (сборник).fb2 · №265",
+        "url": "https://t.me/books_AgKr/265"
+      }
+    ],
+    "aliases": [
+      "Дело смотрительницы (сборник)"
+    ]
+  },
+  {
+    "id": 134,
+    "title": "Причуда Гриншо",
+    "original": "",
+    "category": "stories",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "09. Причуда Гриншо.fb2 · №266",
+        "url": "https://t.me/books_AgKr/266"
+      }
+    ],
+    "aliases": [
+      "Причуда Гриншо"
+    ]
+  },
+  {
+    "id": 135,
+    "title": "Свидетель обвинения (электронное издание)",
+    "original": "",
+    "category": "collections",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Агата Кристи Свидетель обвинения.fb2 · №283",
+        "url": "https://t.me/books_AgKr/283"
+      }
+    ],
+    "aliases": [
+      "Агата Кристи Свидетель обвинения"
+    ]
+  },
+  {
+    "id": 136,
+    "title": "Большое путешествие",
+    "original": "",
+    "category": "nonfiction",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Большое путешествие.fb2 · №284",
+        "url": "https://t.me/books_AgKr/284"
+      }
+    ],
+    "aliases": [
+      "Большое путешествие"
+    ]
+  },
+  {
+    "id": 137,
+    "title": "Агата и археолог. Мемуары мужа Агаты Кристи",
+    "original": "",
+    "category": "nonfiction",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Агата и археолог Мемуары мужа Агаты Кристи.fb2 · №285",
+        "url": "https://t.me/books_AgKr/285"
+      }
+    ],
+    "aliases": [
+      "Агата и археолог Мемуары мужа Агаты Кристи"
+    ]
+  },
+  {
+    "id": 138,
+    "title": "Автобиография",
+    "original": "",
+    "category": "nonfiction",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "Автобиография.fb2 · №286",
+        "url": "https://t.me/books_AgKr/286"
+      }
+    ],
+    "aliases": [
+      "Автобиография"
+    ]
+  },
+  {
+    "id": 139,
+    "title": "Чёрный кофе (электронное издание)",
+    "original": "",
+    "category": "poirot",
+    "available": false,
+    "description": "Издание, опубликованное в канале. Содержание и конкретная редакция файла отдельно не проверялись.",
+    "telegramFiles": [
+      {
+        "title": "09. Чёрный кофе (2021).fb2 · №75",
+        "url": "https://t.me/books_AgKr/75"
+      },
+      {
+        "title": "09. Чёрный кофе.fb2 · №76",
+        "url": "https://t.me/books_AgKr/76"
+      }
+    ],
+    "aliases": [
+      "Чёрный кофе"
     ]
   }
 ]

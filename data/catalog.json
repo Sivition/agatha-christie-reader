@@ -334,7 +334,19 @@
     "original": "Death Comes as the End",
     "year": 1944,
     "category": "other",
-    "available": false
+    "available": false,
+    "rights": {
+      "status": "verified",
+      "source": "Право на размещение заявлено владельцем канала; независимая проверка не проводилась"
+    },
+    "audio": [
+      {
+        "title": "Слушать в Telegram · 7:12:45",
+        "url": "https://t.me/books_AgKr/316",
+        "rightsStatus": "verified",
+        "rightsSource": "Заявление владельца канала"
+      }
+    ]
   },
   {
     "id": 42,

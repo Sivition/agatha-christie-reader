@@ -6,14 +6,15 @@
 <meta name="description" content="Читальня Агаты Кристи — книги и аудио из Telegram">
 <title>Читальня Агаты Кристи</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<link rel="stylesheet" href="styles.css">
-<script src="app.js?v=20261128-2" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261128-3">
+<script src="edition-reader.js?v=20261128-3" defer></script>
+<script src="app.js?v=20261128-3" defer></script>
 </head>
 <body>
 <header class="masthead"><div class="brand"><span class="monogram" aria-hidden="true">AC</span><div><span class="eyebrow">ЛИТЕРАТУРНАЯ ЧИТАЛЬНЯ</span><h1>Агата Кристи</h1></div></div><button id="theme" class="icon-button" type="button" aria-label="Переключить тему">◐</button></header>
 <main>
 <section id="library">
-<div class="intro"><span class="eyebrow">БИБЛИОТЕКА ДЕТЕКТИВА</span><h2>Каждая книга — новая загадка</h2><p>Книги и аудиозаписи из канала. Выберите произведение, издание или часть аудиокниги и откройте оригинальную публикацию в Telegram.</p></div>
+<div class="intro"><span class="eyebrow">БИБЛИОТЕКА ДЕТЕКТИВА</span><h2>Каждая книга — новая загадка</h2><p>Книги и аудиозаписи из канала. Выберите произведение и издание. Читайте в читальне, скачивайте файлы или слушайте аудио в Telegram.</p></div>
 <div class="search"><label for="search">Поиск произведений</label><input id="search" type="search" autocomplete="off" placeholder="Название, год, оригинальное название"></div>
 <nav id="sections" aria-label="Разделы библиотеки"><button data-section="all" class="selected">Все книги</button><button data-section="poirot">Эркюль Пуаро</button><button data-section="marple">Мисс Марпл</button><button data-section="tommy">Томми и Таппенс</button><button data-section="other">Другие детективы</button><button data-section="stories">Рассказы</button><button data-section="plays">Пьесы</button><button data-section="westmacott">Мэри Уэстмакотт</button><button data-section="audio">Аудиокниги</button><button data-section="favorites">Избранное</button></nav>
 <div class="section-heading"><h2 id="section-title">Все произведения</h2><span id="count" role="status" aria-live="polite"></span></div>
@@ -21,6 +22,6 @@
 </section>
 <section id="reader" hidden><button id="back" type="button">← К каталогу</button><div id="book-details"></div><div id="reader-controls" hidden><button id="font-minus" type="button" aria-label="Уменьшить шрифт">А−</button><button id="font-plus" type="button" aria-label="Увеличить шрифт">А+</button></div><article id="book-text"></article></section>
 </main>
-<footer><a href="https://t.me/books_AgKr" id="channel">Канал «Книги Агаты Кристи»</a><p>Файлы находятся в Telegram. Читальня не хранит копии книг и аудиозаписей. Для FB2 и EPUB может потребоваться приложение для чтения.</p><a href="https://www.agathachristie.com/stories">Официальный каталог произведений</a></footer>
+<footer><a href="https://t.me/books_AgKr" id="channel">Канал «Книги Агаты Кристи»</a><p>Файлы доступны в Telegram. Подключённые издания читаются сразу; скачанные FB2 и EPUB можно открыть в самой читальне.</p><a href="https://www.agathachristie.com/stories">Официальный каталог произведений</a></footer>
 </body>
 </html>

@@ -1,1 +1,2290 @@
-{}
+{
+  "2": {
+    "file": "data/editions/2.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/2",
+    "sha256": "df5f1568e8a7dcfc3d8b1c9f70db2fc79480ad770e284b600f4d6dc342788629"
+  },
+  "3": {
+    "file": "data/editions/3.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/3",
+    "sha256": "4d4847d0c9829cee97a9bca87c4ae8b1185aead652eaf8852c9ab607ae15bfff"
+  },
+  "4": {
+    "file": "data/editions/4.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/4",
+    "sha256": "dca05496db12981a79cd68c9df1f7c300dac85ff0cbe6817e48f71f35e339053"
+  },
+  "5": {
+    "file": "data/editions/5.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/5",
+    "sha256": "ed9f9eb25aecc7b0ba8f6984135b4f8786a8bef5a5d16d9a230a5890fd7a6f5e"
+  },
+  "6": {
+    "file": "data/editions/6.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/6",
+    "sha256": "16107a17038fab4476514a203d3630a5ed025301b002d93874b143fab290bfca"
+  },
+  "7": {
+    "file": "data/editions/7.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/7",
+    "sha256": "a00ba5fdad220196346df48383276895545c9d185e8cda30634f9fd589194f1c"
+  },
+  "8": {
+    "file": "data/editions/8.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/8",
+    "sha256": "2188d1435efbabfdd0600c4e3cf1e352359656d3746107de48970625c5634c6b"
+  },
+  "9": {
+    "file": "data/editions/9.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/9",
+    "sha256": "a6f64fd0320ec60d416b35302d50c2f9ff66daf2eb623ddd0c996e85081f3fcc"
+  },
+  "10": {
+    "file": "data/editions/10.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/10",
+    "sha256": "9b0f06b8b2db129da230b1476421470921e7dfc4430fe845c8e48c1c71f70d75"
+  },
+  "11": {
+    "file": "data/editions/11.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/11",
+    "sha256": "428d89615e6f20947ac974567559ecb8ec77de554a3464e3a17cdd58164c7a53"
+  },
+  "12": {
+    "file": "data/editions/12.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/12",
+    "sha256": "0223b73eb66773f4b5e69b3f515940409b0bb2bd69ee2b04feb032722279d99b"
+  },
+  "13": {
+    "file": "data/editions/13.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/13",
+    "sha256": "ff923b1220dfe07728aac490844dc6e5db7df498ee8a74b1732e5d594eb9694d"
+  },
+  "14": {
+    "file": "data/editions/14.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/14",
+    "sha256": "a7a8b875c4fed099aca2b0acf6f82a09f20812b1578560f709ec9a06681ecd20"
+  },
+  "15": {
+    "file": "data/editions/15.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/15",
+    "sha256": "89f8c5a69626a146a61651bf80d9f36b4f007d4085432ef37d018d537f104843"
+  },
+  "16": {
+    "file": "data/editions/16.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/16",
+    "sha256": "0ef88d3d64a2c578bcc55d2be9a53007eeaa8362636a0149f22e3bdd1362f78e"
+  },
+  "17": {
+    "file": "data/editions/17.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/17",
+    "sha256": "fd6c1fa0331e1c1c360208c1e4b06e4866578fae76175c4fac82a2762709f66d"
+  },
+  "18": {
+    "file": "data/editions/18.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/18",
+    "sha256": "d9ae80b8fcf9833a4be365735bae82ff21ef0863ae665809ffcf8981c57636f7"
+  },
+  "19": {
+    "file": "data/editions/19.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/19",
+    "sha256": "830c3861337e9efe6d9bf7fe3d3b84911f4f68ede86ff57676c3f1557bbce491"
+  },
+  "20": {
+    "file": "data/editions/20.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/20",
+    "sha256": "d6621f8c3605a04d0ee54b7c14a68f289ad781676c1950dcc211066010457fe9"
+  },
+  "21": {
+    "file": "data/editions/21.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/21",
+    "sha256": "edf0b988e77b4f5ce8665550257b90dfd50a8da4b0f2fa7ba5f8ab55896755e2"
+  },
+  "22": {
+    "file": "data/editions/22.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/22",
+    "sha256": "b85d75489e5b7dc9678ef589b3df75b9741d5334a9026a1c3955fde88c7db87a"
+  },
+  "23": {
+    "file": "data/editions/23.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/23",
+    "sha256": "4fdf3b43d4c45bc5cd3f5dbb603e110888600ef7d3f3e7a048ad9159b16f1007"
+  },
+  "24": {
+    "file": "data/editions/24.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/24",
+    "sha256": "bcac5c7a92cc9cf76a2e55434035a68c58de0e12335f104ea7753704d555ef2e"
+  },
+  "25": {
+    "file": "data/editions/25.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/25",
+    "sha256": "b0c228ab73ba70e0b2237841a21d72f39a969c6a2b5ca89151ce8b0a5479c609"
+  },
+  "26": {
+    "file": "data/editions/26.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/26",
+    "sha256": "ed5567d20ae58fb551b4ae094b530cc8464f75561f9bf42568558865c8f4247f"
+  },
+  "27": {
+    "file": "data/editions/27.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/27",
+    "sha256": "4fe455962df5c7b89b2d917deed227199bcf44774c06e023b10e5773c8a12dd5"
+  },
+  "28": {
+    "file": "data/editions/28.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/28",
+    "sha256": "9a25e313094c1ab26e1e4c572f927b6636c78f3f67e0e7a5d0ab8835b1c24926"
+  },
+  "29": {
+    "file": "data/editions/29.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/29",
+    "sha256": "141b5712dad0f0eb004c2335f4703d3debbb05b29cede38616f4b91cd09bd9f0"
+  },
+  "30": {
+    "file": "data/editions/30.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/30",
+    "sha256": "39830ec2b6cfb527f1da3cf3c0a5a066c6c26a4f3da4cdb4912246d91110e9f4"
+  },
+  "31": {
+    "file": "data/editions/31.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/31",
+    "sha256": "ceb3199c2557add5882fdb23f47c2009f5a882b458d919a11c9590dc9fe7ef0a"
+  },
+  "32": {
+    "file": "data/editions/32.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/32",
+    "sha256": "4c820f3a67fcfc7702952c76476a1d5b5662739cba8ae6514383d6f22a1ce135"
+  },
+  "33": {
+    "file": "data/editions/33.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/33",
+    "sha256": "e37c3e0d99a083a38e239b0094540b16906cd4fdc891a049f050af560eb702d4"
+  },
+  "34": {
+    "file": "data/editions/34.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/34",
+    "sha256": "5377aa2c0257e87ce19b444acbe7ebd997d1660307a7079715ac7975b01cf451"
+  },
+  "35": {
+    "file": "data/editions/35.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/35",
+    "sha256": "6ebd46281bab67a250a6ad8bc3735b81404b2025348f99fabb5bad1b5c4d8297"
+  },
+  "36": {
+    "file": "data/editions/36.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/36",
+    "sha256": "f974753c15da57ec17ed471f05ea4efeb502bf784d55974739d786ea4a552e52"
+  },
+  "37": {
+    "file": "data/editions/37.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/37",
+    "sha256": "445b72000214d10d8863e77ee8c989c3919e9002874d08f473e460b33acc7d37"
+  },
+  "38": {
+    "file": "data/editions/38.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/38",
+    "sha256": "ea09ecec14fb99c01f944f8897a4b133e668873e7ea351a92b9356a051c113c2"
+  },
+  "39": {
+    "file": "data/editions/39.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/39",
+    "sha256": "d335e2e2c2d233f242d7492dbd755063a71e7262a6cddc0856bf2d40f96859b4"
+  },
+  "40": {
+    "file": "data/editions/40.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/40",
+    "sha256": "3e8e504bd02363574d3f7ae2f723a16f6ca85062ef36ad36833740dacee47be1"
+  },
+  "41": {
+    "file": "data/editions/41.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/41",
+    "sha256": "f13198bbcfd49e29ae152fc02e9582d1b53bc14afca75c1b029db4bca724a4a5"
+  },
+  "42": {
+    "file": "data/editions/42.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/42",
+    "sha256": "580dbd8f5d3d402aca2bbeefbc3e1db0e267cc45d22c8f3cdae1c317edd8c65e"
+  },
+  "43": {
+    "file": "data/editions/43.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/43",
+    "sha256": "d2aadd2d48d8df3c75e7efdcadd21184bc32a79194af78c5648ea9ae7a8ced7a"
+  },
+  "44": {
+    "file": "data/editions/44.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/44",
+    "sha256": "af1c71ea8c740afbbefe0165aa7e7584eca3485ce6e66253841423442762f277"
+  },
+  "45": {
+    "file": "data/editions/45.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/45",
+    "sha256": "f8eb30c8ca2230b71597556bd944d5ea4c8ac9d5a38a7058ebdd18c1839d4411"
+  },
+  "46": {
+    "file": "data/editions/46.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/46",
+    "sha256": "be3039d421672b64597e23b09dba3288ebdd3d4459fef172b2a5b810fdf5cada"
+  },
+  "47": {
+    "file": "data/editions/47.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/47",
+    "sha256": "d72a6cc4678861f37b68237e2578a4322240fccdd401e8918b41e7869bb37695"
+  },
+  "48": {
+    "file": "data/editions/48.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/48",
+    "sha256": "68c8903702d2359d2984ea853f8002fab7b0e1708a5d5fcb2fe31f92a8512ae8"
+  },
+  "49": {
+    "file": "data/editions/49.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/49",
+    "sha256": "ab283abfa09fe577a075eccebf062fcb1771495f84156c6b6da5fb3e53c875ef"
+  },
+  "50": {
+    "file": "data/editions/50.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/50",
+    "sha256": "78c63531e9b5e086eed79669160bca2a35bc0f8151a58686a54ea9dc1b862109"
+  },
+  "51": {
+    "file": "data/editions/51.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/51",
+    "sha256": "2d5e0b4119128fdeb83655081dc6e96a9d1f98810960d959ec67487893763b64"
+  },
+  "53": {
+    "file": "data/editions/53.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/53",
+    "sha256": "5c79debbf834d4d6dba1c59534c565eb8718fdd7f18aee03d2cd5499dfe0c626"
+  },
+  "54": {
+    "file": "data/editions/54.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/54",
+    "sha256": "dc690a2e1b23cbe88e37812ce993438e6df1a36b0d0df536c39ac281597e1166"
+  },
+  "55": {
+    "file": "data/editions/55.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/55",
+    "sha256": "b8952a94b87886a2350237ba8bb950c59052604a93e333ff4addf3aaf341a1f7"
+  },
+  "56": {
+    "file": "data/editions/56.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/56",
+    "sha256": "00932f6d845cb32b001eb9171075de7107dcb5c793d2f2da77efc4f75673323f"
+  },
+  "57": {
+    "file": "data/editions/57.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/57",
+    "sha256": "953e441f0c83cb85426d88d99cf4454b5da66c2a2dcd2c400b3103dae38c8b8c"
+  },
+  "58": {
+    "file": "data/editions/58.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/58",
+    "sha256": "4836752dd9a2d4caaa5fd177ec3ae3320f243ee5aa79d5d3489f32cc2ca44306"
+  },
+  "59": {
+    "file": "data/editions/59.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/59",
+    "sha256": "f094c17c2e7e6b4fac639a056b63e3f429fe162e08afe4f958d8fe9ce3dadd6b"
+  },
+  "60": {
+    "file": "data/editions/60.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/60",
+    "sha256": "247b1096f2f78573da6ec7e79d85c5df9b252b8ab8be1260f507154edfa97771"
+  },
+  "61": {
+    "file": "data/editions/61.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/61",
+    "sha256": "f5eaf435dc5c575ef2b374d38340e124f9adb72dfe3f434f22c6021c55c7ce02"
+  },
+  "62": {
+    "file": "data/editions/62.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/62",
+    "sha256": "946d87d8ab198181713d5704ef2097d91c3a3b23ba173e90b0dd3a1096c66110"
+  },
+  "63": {
+    "file": "data/editions/63.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/63",
+    "sha256": "ac54a9bc38f2d3d905934852c50245a404c6e14e948618ca037286674c398f20"
+  },
+  "64": {
+    "file": "data/editions/64.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/64",
+    "sha256": "d75526999f353c16c61bf34d91c946e6e5aea052e4ccd718ded8cfbcbbcc47f9"
+  },
+  "65": {
+    "file": "data/editions/65.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/65",
+    "sha256": "3b318164c55bda50e7ca6c265b301c61f0e68110ca45d4fb257e7389b447ec61"
+  },
+  "66": {
+    "file": "data/editions/66.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/66",
+    "sha256": "30bebf30b0559296a6f95b8765176a760c2fe010b3e95809abde75bd0de1b093"
+  },
+  "67": {
+    "file": "data/editions/67.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/67",
+    "sha256": "4f606a97fef8fed5798584db99ef9db95dbe8fa0821f1c04a26344db245a0c1a"
+  },
+  "68": {
+    "file": "data/editions/68.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/68",
+    "sha256": "f99ea5a732f8c99237d9949318babdafed0ce89b3d630b446dc08f61414cc309"
+  },
+  "69": {
+    "file": "data/editions/69.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/69",
+    "sha256": "7e714cf1e28d94256eff586f2c5e45f241f7ecfdb94824bb94293d56bd1f4175"
+  },
+  "70": {
+    "file": "data/editions/70.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/70",
+    "sha256": "a20c2770f18dcc63b38738329575f1ca16ff8a2da658585cbde5c82502b99c31"
+  },
+  "71": {
+    "file": "data/editions/71.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/71",
+    "sha256": "f00cc97170c8ab9eb5d9f1d64cfa1474303b71bef745b89ac3f546ea83771170"
+  },
+  "72": {
+    "file": "data/editions/72.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/72",
+    "sha256": "481f570e70daf290f808c71c6762dc4b13e41a1c425d1f50dd8804c4529cd1ec"
+  },
+  "73": {
+    "file": "data/editions/73.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/73",
+    "sha256": "65e5f4a57f3353a4510f1e83289bc2aa331058bcf0dccbf7ed1892ec70b52744"
+  },
+  "74": {
+    "file": "data/editions/74.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/74",
+    "sha256": "59658599428dc848051f587df2c2bd0675d0eba7c43b39c8e3313c8a98499122"
+  },
+  "75": {
+    "file": "data/editions/75.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/75",
+    "sha256": "1348683a99a222f9f8b169576f55f63184670c50e3aa68632caa397888f70674"
+  },
+  "76": {
+    "file": "data/editions/76.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/76",
+    "sha256": "56d2ac4427a76ad02ebfc7d85afed62c5ea6a962f4d00310552ea837e1abdcc9"
+  },
+  "77": {
+    "file": "data/editions/77.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/77",
+    "sha256": "7d630323edad5053fafc8a7ee83981783c62add02de97b5365f782ecfe7c4195"
+  },
+  "78": {
+    "file": "data/editions/78.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/78",
+    "sha256": "5050f256652cd5280de690f2a224325c7db6e7d62791b2cd54ab71d0863e252f"
+  },
+  "79": {
+    "file": "data/editions/79.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/79",
+    "sha256": "4d0f87d56f2c7a41e5a26301ad8ea6a778bf5f54d7681089a6146f1f711a382f"
+  },
+  "80": {
+    "file": "data/editions/80.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/80",
+    "sha256": "ea384355813224c0fcab95f3b1b9de125dd309f0c0123e3cd72e5bb81b767092"
+  },
+  "81": {
+    "file": "data/editions/81.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/81",
+    "sha256": "b4ddf913c1a82d7ab3807d59835678fbea2d896bb5d9b48917a2a94f6b516dec"
+  },
+  "82": {
+    "file": "data/editions/82.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/82",
+    "sha256": "0cc0a47309b59c433811f79c647ad9a359b37e0877264e25c0dd3021009199b0"
+  },
+  "83": {
+    "file": "data/editions/83.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/83",
+    "sha256": "c0ef92394e2ce2bdedfc0efc469ed19382eb34fe4898d9c8a2c22adc4342ecdf"
+  },
+  "84": {
+    "file": "data/editions/84.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/84",
+    "sha256": "fd7168bac26b3e33d90c738dae5c9b92a20aef3e9742caba4ae1a84261aa05e2"
+  },
+  "85": {
+    "file": "data/editions/85.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/85",
+    "sha256": "65030ca05e0fd1c3fb311a65361e9c8fb1f72142378e491c6b07a033d7f64f5e"
+  },
+  "86": {
+    "file": "data/editions/86.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/86",
+    "sha256": "0d1f420c16b2dd378bc02664c0dc770b9da7ecb8a8f577657d81b5c2a0b157fc"
+  },
+  "87": {
+    "file": "data/editions/87.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/87",
+    "sha256": "6573df7e39e7b52a37fc932464573b07f230dff22082ceb6d181e4e1e5fca277"
+  },
+  "88": {
+    "file": "data/editions/88.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/88",
+    "sha256": "8931f26d86a8c32784554432cd9a84f78ddfe4c160d4c32eeaf5749ff9300a2f"
+  },
+  "89": {
+    "file": "data/editions/89.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/89",
+    "sha256": "8e52223df9f3e2c192ebb22d08fd5778a566a427ceedcc3d1907c4728d10c95b"
+  },
+  "90": {
+    "file": "data/editions/90.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/90",
+    "sha256": "32bba2d49aac26e5421ed9996fa50a49fbdcd51654675d2774e935e2e025a7fb"
+  },
+  "91": {
+    "file": "data/editions/91.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/91",
+    "sha256": "6a62ddd9bb41b850c3c129cf0be4af7771eaf13bf3209f0d4cad365731367fbe"
+  },
+  "92": {
+    "file": "data/editions/92.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/92",
+    "sha256": "ed5514adbcdd1fb6582dea4b8137932b97681697eff03c39a8dfa96eec2727d2"
+  },
+  "93": {
+    "file": "data/editions/93.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/93",
+    "sha256": "4f435508b268dae49b9e762873f89d48aefd92559ba9ba63e7ddb4e4a19fb52c"
+  },
+  "94": {
+    "file": "data/editions/94.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/94",
+    "sha256": "5bfa8a1a83f0406a8ce40282fe18d9922d1ce8dc2c54ae2ae7ca13d3ac96b5e2"
+  },
+  "95": {
+    "file": "data/editions/95.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/95",
+    "sha256": "4f837a7f2584c62d2f40059dcdb93faa5481f7858b67ce52fe8ff869861e1a29"
+  },
+  "96": {
+    "file": "data/editions/96.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/96",
+    "sha256": "265b4593f1db069b12fc820dbb1f3ff28ea56e11986ad0238878b6854cbef9db"
+  },
+  "97": {
+    "file": "data/editions/97.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/97",
+    "sha256": "2908e3b24b744e3813a879776fd46e7919cf71b00a3f508283c268600236edce"
+  },
+  "98": {
+    "file": "data/editions/98.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/98",
+    "sha256": "95a1fdc60820995ef182b05dcf5458fc488c2edc18f3c51ac12e9a21af43c475"
+  },
+  "99": {
+    "file": "data/editions/99.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/99",
+    "sha256": "a04f9ceba7b82a60e05cdf7117e9fe41c2a887c4b9600b454c9045f32cd2c67f"
+  },
+  "100": {
+    "file": "data/editions/100.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/100",
+    "sha256": "2bac6bfc2146a3eadc66e0a63c8b68e43c0f48a02b529abb0197e15c6c45f09d"
+  },
+  "101": {
+    "file": "data/editions/101.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/101",
+    "sha256": "b67cc2a9ba52fe1ebde94004c69b48c99b6b62453724a4ccf1d7c0c40e0c618a"
+  },
+  "102": {
+    "file": "data/editions/102.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/102",
+    "sha256": "6e0b6ae32e13dc1d8c5557d61c59c3312f3bcf981a7c3f7c8c7c2cf1abcd25f6"
+  },
+  "103": {
+    "file": "data/editions/103.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/103",
+    "sha256": "0e13bf8f45b41f637820f2d6a558c077605748a54e48bc25a94694acb7ce4d58"
+  },
+  "104": {
+    "file": "data/editions/104.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/104",
+    "sha256": "d4381ee93e7fcdd0394aacc420968b6bdf1dd2b33a40db6f0d3327b37932a77c"
+  },
+  "105": {
+    "file": "data/editions/105.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/105",
+    "sha256": "e0f885f8c1a45b1b3f18834e0b9e56fcbf130bf2d94696d1ed57c3a99617272f"
+  },
+  "106": {
+    "file": "data/editions/106.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/106",
+    "sha256": "a4b8c527c3df9970baef0e2af93c0b6b4fd91b6a0662582e8ace268fdc9af35e"
+  },
+  "107": {
+    "file": "data/editions/107.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/107",
+    "sha256": "549e1984877bc0fe5fbd4ffc29c2d7683959dbb4d0f139eb1a33529eecda9fb3"
+  },
+  "108": {
+    "file": "data/editions/108.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/108",
+    "sha256": "91faab34b24124f4f92bd3ee46d271f2939ff361ade720310339bd5def58de9e"
+  },
+  "109": {
+    "file": "data/editions/109.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/109",
+    "sha256": "7558dbf242925d75b114324f81b2d88890fb631f16891defe3e8bc15537ee34f"
+  },
+  "110": {
+    "file": "data/editions/110.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/110",
+    "sha256": "7a880c13876c692a5510e3fcdae0568f157a79b2e49d1937c92f686f7d0f2bcc"
+  },
+  "111": {
+    "file": "data/editions/111.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/111",
+    "sha256": "e314299c31cf4457e483e874dc947a0ccfba5048617b399b6b683db45e666df8"
+  },
+  "112": {
+    "file": "data/editions/112.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/112",
+    "sha256": "b0128ee9b777716fbad88e33387633452667bc03940af0501beb3ca61d500904"
+  },
+  "114": {
+    "file": "data/editions/114.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/114",
+    "sha256": "3836063bf75c53c136f563e22796ed362e6cc569161860d6c6ff5c552a0b616b"
+  },
+  "115": {
+    "file": "data/editions/115.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/115",
+    "sha256": "4b9fce04789e34fcf423df9bf132771558d5f8c1be45232879e746314cf701e1"
+  },
+  "116": {
+    "file": "data/editions/116.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/116",
+    "sha256": "270f63ee061304db26115a6666dfc2db31d6643ea40abed3dfe2bb02057052ed"
+  },
+  "117": {
+    "file": "data/editions/117.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/117",
+    "sha256": "aeb0b50ff4e8a03af0aaf76534ccde84e5c099c0a4d46358c1ef14bc2bbda22a"
+  },
+  "118": {
+    "file": "data/editions/118.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/118",
+    "sha256": "756d576508f3d4cfcf90c6e9a519bb83ac47792998a0e6c0d3eed9dd34ebf15e"
+  },
+  "119": {
+    "file": "data/editions/119.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/119",
+    "sha256": "72284b8496f4f3cb0d3fe2a44e36598fdac1f1b7b930d45da290b16c5b094c20"
+  },
+  "120": {
+    "file": "data/editions/120.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/120",
+    "sha256": "30d6291db94a646358b11bd1e23a7113de6fa9916d282059f94895522de8cb30"
+  },
+  "121": {
+    "file": "data/editions/121.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/121",
+    "sha256": "fd14c3f32cbf81065cf99d78eeb2c73a106cfa1b7cdae7c5ef46a3c82949363a"
+  },
+  "122": {
+    "file": "data/editions/122.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/122",
+    "sha256": "746a871450aa3ebb164dae0cff7df37dd60acbe18dd085a74e00268060b47639"
+  },
+  "123": {
+    "file": "data/editions/123.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/123",
+    "sha256": "accfbb5cb5e63a47fb2becd3d9c693d627ef758d226ff90962f9e4f52a9decc2"
+  },
+  "124": {
+    "file": "data/editions/124.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/124",
+    "sha256": "6ad9643da88eabe815e076a094e7b73e704ec02dc48ce1a19a1f994d7ea33153"
+  },
+  "125": {
+    "file": "data/editions/125.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/125",
+    "sha256": "2a802b389d9630f39314a9d451094ccb7602a24792013deedb44edc34a2b497f"
+  },
+  "126": {
+    "file": "data/editions/126.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/126",
+    "sha256": "fac0ce825c50f90bf97dfe546be001b927910123bd3df9aeb67ad484ed8db081"
+  },
+  "127": {
+    "file": "data/editions/127.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/127",
+    "sha256": "684f34a2524413b16c21567a684cc12c44b1340fe27543a3230b972afe4b696e"
+  },
+  "128": {
+    "file": "data/editions/128.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/128",
+    "sha256": "396e9038a2b46c64a38f635c022b74e0ebb9be3e65ea641cccc14a5e5d6a9a52"
+  },
+  "129": {
+    "file": "data/editions/129.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/129",
+    "sha256": "d5d97c8076563a6b51a20c1264646009655db1513f34f1bb59ef88cecdc80fb8"
+  },
+  "130": {
+    "file": "data/editions/130.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/130",
+    "sha256": "ddc95b235704ddf4f837a888fefad6d4ec2a9213dc3d0dedcb751585bedd267c"
+  },
+  "131": {
+    "file": "data/editions/131.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/131",
+    "sha256": "c572e4066442be8cf2f5f8a1d760257ae84b4956b0b60c799b3bd869e1f76626"
+  },
+  "132": {
+    "file": "data/editions/132.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/132",
+    "sha256": "32210cb835e0fa285166f4f99577d036a58ce8d1b3087cc3a42f6928b1dcf023"
+  },
+  "133": {
+    "file": "data/editions/133.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/133",
+    "sha256": "2233d92d357b9b2772690af8b6527f40d4c1bee2c1a7269caf3bb5db55fc7794"
+  },
+  "134": {
+    "file": "data/editions/134.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/134",
+    "sha256": "48061199508f82279d37e876694b1aea0990f61a2d4e3fcab726c2b2924c86f2"
+  },
+  "135": {
+    "file": "data/editions/135.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/135",
+    "sha256": "6d53942bfec9a8230a68bfb37fc1909fef577dd9f3ff5022b5a6730f2dca801d"
+  },
+  "136": {
+    "file": "data/editions/136.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/136",
+    "sha256": "f44394571e1671c882982012a70349f393a945c3e9eef88d49703c8950d65599"
+  },
+  "137": {
+    "file": "data/editions/137.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/137",
+    "sha256": "b81fe89c90cced535e5899320f85f18a4459f9be8c580005e7515eb3a5f16eb8"
+  },
+  "138": {
+    "file": "data/editions/138.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/138",
+    "sha256": "92df55ba572acd613b9999c70274fab3d8851ac33488d4bb1fe1786022e325ea"
+  },
+  "139": {
+    "file": "data/editions/139.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/139",
+    "sha256": "29b8a110407e55a77e34134b4c5be4456d7ca4a8c33c12a3828493593ff68921"
+  },
+  "140": {
+    "file": "data/editions/140.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/140",
+    "sha256": "846dc821261a6c1863ce9da8fdde4a57aeea6c183e20e510e729159d994fbfca"
+  },
+  "141": {
+    "file": "data/editions/141.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/141",
+    "sha256": "8740fba8b4829346e7deed248461b5dd7e93c366df5661ec1601ea87cdab31ac"
+  },
+  "142": {
+    "file": "data/editions/142.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/142",
+    "sha256": "afe82c69012b9133eeff45aa709da100792f11a6f37822c8b234eb0566ecf307"
+  },
+  "143": {
+    "file": "data/editions/143.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/143",
+    "sha256": "0c653ff6c62a5ecb882a5daa39f4fd9ebf66799d54d9aaa69426e8372e0553bb"
+  },
+  "144": {
+    "file": "data/editions/144.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/144",
+    "sha256": "f00cc97170c8ab9eb5d9f1d64cfa1474303b71bef745b89ac3f546ea83771170"
+  },
+  "145": {
+    "file": "data/editions/145.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/145",
+    "sha256": "d2e1df105f8dca8bb13e15be1cee5519e7292cb7b6bf34990a18856e8508a7d5"
+  },
+  "146": {
+    "file": "data/editions/146.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/146",
+    "sha256": "165716caad096559689d4ea67e75d82beb9e512a9146396d863cba8110f6b52e"
+  },
+  "147": {
+    "file": "data/editions/147.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/147",
+    "sha256": "4441f454b8faf76e5d3aebd70e5c79179addb81607350f856862596f87beab9a"
+  },
+  "148": {
+    "file": "data/editions/148.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/148",
+    "sha256": "84a2d6b23a0f7c2b0c085b2a991c91b614d5404d9652889b92dc3f46ce9d3fdc"
+  },
+  "149": {
+    "file": "data/editions/149.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/149",
+    "sha256": "82d9673e54ff2e121850f435a3c0de67eb9c322425c44d7a144fb3a6caf28609"
+  },
+  "150": {
+    "file": "data/editions/150.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/150",
+    "sha256": "e589f799b367dd986ad9e6fcf05165ead8dca2c4fd74d3bba6431b1e0134675d"
+  },
+  "151": {
+    "file": "data/editions/151.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied identical same-name copies; exact message provenance inferred; explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/151",
+    "sha256": "2b2b2da1f67650abb022b7ee0ee9a70a73bea70b750e1bdd46d9574904e941bc"
+  },
+  "152": {
+    "file": "data/editions/152.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/152",
+    "sha256": "8d35c1809552898b05f8f11f50c13fecf3b25b37d5fde003018e04fb94c2cc60"
+  },
+  "153": {
+    "file": "data/editions/153.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/153",
+    "sha256": "df5f1568e8a7dcfc3d8b1c9f70db2fc79480ad770e284b600f4d6dc342788629"
+  },
+  "154": {
+    "file": "data/editions/154.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/154",
+    "sha256": "495ae5451dd24aa971ccf2487c991e6777b01776af545097c1104d094107358d"
+  },
+  "155": {
+    "file": "data/editions/155.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/155",
+    "sha256": "72740f484bf6f4100bf20f853143db72b313cc04330fb2463b32c8e35b0982ec"
+  },
+  "156": {
+    "file": "data/editions/156.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/156",
+    "sha256": "5839fd09c6001cfdc8e1312cf47c9b981cbbc7ba14d5ce46a441f0fb697d25c0"
+  },
+  "157": {
+    "file": "data/editions/157.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/157",
+    "sha256": "16899f6b57db7f238a990baabf318351853141271cd3d7eb30b6719ccb474b9d"
+  },
+  "158": {
+    "file": "data/editions/158.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/158",
+    "sha256": "6db5ee4666677dba32b3f326b780eea14ac726eab66be9d15e636f5dab320c78"
+  },
+  "159": {
+    "file": "data/editions/159.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/159",
+    "sha256": "883500c184cc2fa54eec089db8b0e8345da8cd6454fe887ef1da8e89dd9db870"
+  },
+  "160": {
+    "file": "data/editions/160.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/160",
+    "sha256": "73e5d3e80c88d8d896fe1a0dd50fd4d587c71dd49d723d35fc92bbd916574c01"
+  },
+  "161": {
+    "file": "data/editions/161.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/161",
+    "sha256": "2c27c534b6097bb6da24d8a89166eceb268cfe3e4ed063cdf85885e8fde22d87"
+  },
+  "162": {
+    "file": "data/editions/162.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/162",
+    "sha256": "c56ab712369971fbac9f4056b288fe85fe4f54dd9b02fd9fcc7b5adaab8cf75c"
+  },
+  "163": {
+    "file": "data/editions/163.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/163",
+    "sha256": "b8c141d0a525416d562ee0e95bb60d5f94127427f5fbd4bcac96043b738eeda5"
+  },
+  "164": {
+    "file": "data/editions/164.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/164",
+    "sha256": "acceb159cb215ee5027b952661b71c98f1622cc0e4cf3084000df8d50b105c5d"
+  },
+  "165": {
+    "file": "data/editions/165.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/165",
+    "sha256": "159e9e3d767a846293d63c8549cde026493bcc5dea7624a475fe689734079f2b"
+  },
+  "166": {
+    "file": "data/editions/166.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/166",
+    "sha256": "60df8884c739debea4ac82fca9adc959fd5265e495f8495a0fbd1cb5e2e67f22"
+  },
+  "167": {
+    "file": "data/editions/167.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/167",
+    "sha256": "e789fd8f1ab462bbac3f5070b05c06dcb50b72080dae857357cc8d24125a1b3f"
+  },
+  "168": {
+    "file": "data/editions/168.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/168",
+    "sha256": "22852b893190e27d280196fe9c2338bbf71cf892861ea1a5ad1217191dc94182"
+  },
+  "169": {
+    "file": "data/editions/169.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/169",
+    "sha256": "4395cdfe229f2fc43f83a0ca9a44514faa7f872f0741d0825c776393b5c2e56c"
+  },
+  "170": {
+    "file": "data/editions/170.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/170",
+    "sha256": "6cb6c7e5283fc7ef68d6973a997ad6111176e3cc91a8e03fecf3057e04889da0"
+  },
+  "171": {
+    "file": "data/editions/171.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/171",
+    "sha256": "d46d0f087dca5842b12c26c6ebe2e27482d6ec088e3e3788fb17e60def9c7515"
+  },
+  "172": {
+    "file": "data/editions/172.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/172",
+    "sha256": "d3249d3edd4f6586813426c3ba9a8957ba4b21fe9f66e0048fe7d5e2fa9b03f2"
+  },
+  "173": {
+    "file": "data/editions/173.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/173",
+    "sha256": "5fa5581a2f89a0f6d5a1c2ec88d29ec16da1cc8837c6a946fa7d54821e55495c"
+  },
+  "174": {
+    "file": "data/editions/174.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/174",
+    "sha256": "c50b9eb3bf0fdb7f4dd446a61a5a8816fd9892024e19537bbd2b32efdbed81e3"
+  },
+  "175": {
+    "file": "data/editions/175.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/175",
+    "sha256": "cb2e830375d8c89e5e834e3d3eff49ff42b9ef465d8455489ea190d99728a8f4"
+  },
+  "176": {
+    "file": "data/editions/176.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/176",
+    "sha256": "ac373549826793ded446e87a42531434abafa74dfe01d58ce3fff2b43070587d"
+  },
+  "177": {
+    "file": "data/editions/177.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/177",
+    "sha256": "a40fd24d7d8f6511f9f1c499d62575af0d6b600428b0da1733eb42033db69d02"
+  },
+  "178": {
+    "file": "data/editions/178.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/178",
+    "sha256": "d319ab97ef016d088abf3279f38d19b723a85a941bbe3d0ff88dcefec185609e"
+  },
+  "179": {
+    "file": "data/editions/179.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/179",
+    "sha256": "579a783f90947c1506cdfb3c24a794dcf003dff7f549b5d4c354f766b5da0594"
+  },
+  "180": {
+    "file": "data/editions/180.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/180",
+    "sha256": "b7fa4424d94b272773e59e435e809c3547d67d5d018f3532dc31e675711b5c03"
+  },
+  "181": {
+    "file": "data/editions/181.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/181",
+    "sha256": "48eed70ece0caa4e2185b337c19d8c745d70c6781f8204291a8bba61d467b49f"
+  },
+  "182": {
+    "file": "data/editions/182.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/182",
+    "sha256": "3df6c8970cdbbe3bd503c1331b9342cb545a2b82595b8fe3e97c60834056ef0f"
+  },
+  "183": {
+    "file": "data/editions/183.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/183",
+    "sha256": "282947329f3a5a85f6b8df4ea8619270b50f46186651029a035b2a814b4028b8"
+  },
+  "184": {
+    "file": "data/editions/184.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/184",
+    "sha256": "56a0720cad480e20ebb1555e79744a2660f23ce4b9ccd8eb8baf3c94218360cc"
+  },
+  "185": {
+    "file": "data/editions/185.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/185",
+    "sha256": "b568aa325975f101c19a3606c24505cf5ffc7a17b55b14c04a49f431cdb22b8c"
+  },
+  "186": {
+    "file": "data/editions/186.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/186",
+    "sha256": "5335c4b80096c61797df061b2aafacfa9ad4d31595923e250f23bcbcb56a6969"
+  },
+  "187": {
+    "file": "data/editions/187.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/187",
+    "sha256": "dd742b475be1a7ebdd21b4068a3fd30df8359c3dfa752c51afa273ad5fcecba1"
+  },
+  "188": {
+    "file": "data/editions/188.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/188",
+    "sha256": "047a418d6944589abd3ed7244e185136aa8c07c68b06f4cf1c082c358c52692b"
+  },
+  "189": {
+    "file": "data/editions/189.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/189",
+    "sha256": "81e11393404cdabf9f7f95ab57eaa113e4997edbd061343a2139c2d888299061"
+  },
+  "190": {
+    "file": "data/editions/190.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/190",
+    "sha256": "17786f5fa0e7deda52548b9aa3ded7c9e024ca2a31838eaac4c1fb5358dde50f"
+  },
+  "191": {
+    "file": "data/editions/191.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/191",
+    "sha256": "ac95fb5e5b399f2337afb34b0e860675078c20457422a8bd1830e0ddfbccc742"
+  },
+  "192": {
+    "file": "data/editions/192.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/192",
+    "sha256": "33b83d1e982576ea5572be535f5980832aec771924c0919b4e66b288c6f1df75"
+  },
+  "193": {
+    "file": "data/editions/193.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/193",
+    "sha256": "e3f0f1b978758a48a8546d1b2bfb2bc054ba45113ef45abfc1dc3cd85eafdaf9"
+  },
+  "194": {
+    "file": "data/editions/194.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/194",
+    "sha256": "ebabc59b34f2f5e115757c9fffd977a51ab54a6fa4587383d3a0f073cf42ee69"
+  },
+  "195": {
+    "file": "data/editions/195.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/195",
+    "sha256": "fff33cfe626526af923f202984dae2b5c56fd55741a3924a3efdf01dab6ba0a8"
+  },
+  "196": {
+    "file": "data/editions/196.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/196",
+    "sha256": "1d2193ca93ce3a699eb72a44d605f4546d98cc749539fd1a16efcb74da1447ed"
+  },
+  "197": {
+    "file": "data/editions/197.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/197",
+    "sha256": "2e05208fe427da2c9d813a5f23caa93372fe775c93e14e94dcf1952c3b3e43df"
+  },
+  "198": {
+    "file": "data/editions/198.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/198",
+    "sha256": "9a2cc2f2abe5ade610f2a1027d41873079fdda5fbe652eebfbcd7306248a153a"
+  },
+  "199": {
+    "file": "data/editions/199.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/199",
+    "sha256": "ecd72f4760a4c4647741dd57bb40f6f6bc77ca41e9cce6febcafbf1aced21cf7"
+  },
+  "200": {
+    "file": "data/editions/200.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/200",
+    "sha256": "366ac8357ee2145e5b650ed422da3443f012838962bc8074a0754a5cf3857813"
+  },
+  "201": {
+    "file": "data/editions/201.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/201",
+    "sha256": "e4f3a3230a6b9b5cdd4a92cf2b901dab96be2bb1a8a29a8e264bfd51f9a806dd"
+  },
+  "202": {
+    "file": "data/editions/202.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/202",
+    "sha256": "86a98f392ae06defd2b5e298c06d98382f8e681e32e0ee9a50911383eecae6af"
+  },
+  "203": {
+    "file": "data/editions/203.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/203",
+    "sha256": "89a07124594dbe0a0c33d9dc667bbfc1971d4dc69e774a341fc541316b160111"
+  },
+  "204": {
+    "file": "data/editions/204.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/204",
+    "sha256": "4a1279ab8da13efcf0ac4ad93c4250fd8df4112c9295477fba28cce5ad37af9b"
+  },
+  "205": {
+    "file": "data/editions/205.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/205",
+    "sha256": "f431c6b9eb77f96be43c1ae1068e83d3365d44c3b4f5d3b2771f16c0f977ca54"
+  },
+  "206": {
+    "file": "data/editions/206.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/206",
+    "sha256": "b70d839d97f9e5a07b46dd4f4f4fe32d754a2a2901720fe25757f6e688eb8589"
+  },
+  "207": {
+    "file": "data/editions/207.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/207",
+    "sha256": "676e817afdd736b3adae34b265bd24e94ba6ae74cb4ba2ce09e4ed112de247e0"
+  },
+  "208": {
+    "file": "data/editions/208.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/208",
+    "sha256": "89ba802be360d3bcbfae616fcafc03ba314dd2f49137fc49751b95518e8a29ef"
+  },
+  "209": {
+    "file": "data/editions/209.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/209",
+    "sha256": "d3ae667c61574d4874d8df91a86b0a3aa82ce5c45069c5f815645e354b6a12b3"
+  },
+  "210": {
+    "file": "data/editions/210.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/210",
+    "sha256": "3abcf6ec862a925bbd54afa02f1fd3b14b9986720aa5b5782fe142254d275272"
+  },
+  "211": {
+    "file": "data/editions/211.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/211",
+    "sha256": "b19e09e4edd0e4581145e4792dc1627d648bf5ecae9fb22ae7dfbeaeabb36633"
+  },
+  "212": {
+    "file": "data/editions/212.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/212",
+    "sha256": "6ab17d1ea91ff11eebed395ec8fcfca694a0307eb040b656a2efd733d278568a"
+  },
+  "213": {
+    "file": "data/editions/213.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/213",
+    "sha256": "7e301f2b90609d0801166cdd646aabd39af50e8eb8f96d37dd14d1a38b41422f"
+  },
+  "214": {
+    "file": "data/editions/214.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/214",
+    "sha256": "dbc2b6499873df6dff29f15e86a166f56d8ae3ee23a39083eeb7b441116da6f5"
+  },
+  "215": {
+    "file": "data/editions/215.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/215",
+    "sha256": "b3838142e95d537981c57c070211462ca22a1d9edffbbd37126f0dec382e194b"
+  },
+  "216": {
+    "file": "data/editions/216.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/216",
+    "sha256": "a85de20e8e8715a3b3973fe0b55869afef7ca01d70725e2d5494a5eb043a0570"
+  },
+  "217": {
+    "file": "data/editions/217.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/217",
+    "sha256": "f6c0ca5bbb953b6c462f3ef312720a1e8660c08f973145090ebfd0d17cf40f38"
+  },
+  "218": {
+    "file": "data/editions/218.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/218",
+    "sha256": "a36fa54a6ce0e259739fcdb5f88f3b57d903ab7946e5261aa357caa9844d06a6"
+  },
+  "219": {
+    "file": "data/editions/219.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/219",
+    "sha256": "e9147dd5cd536d0a8b46fdafa482d38011d722eb77f514255a010eb81a503117"
+  },
+  "220": {
+    "file": "data/editions/220.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/220",
+    "sha256": "7ea12fa4ca494642cb08ab27f4daea1b7b1286222917e42356f107ced142a724"
+  },
+  "221": {
+    "file": "data/editions/221.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/221",
+    "sha256": "680f1d9373457177d692b9050b3aa8e24aabae483a683b0af1c9ef2c296dc962"
+  },
+  "222": {
+    "file": "data/editions/222.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/222",
+    "sha256": "db75fb3c7e7676e4a000c43d402250605af9c51b4cfb1b607cbe194f0326e8f8"
+  },
+  "223": {
+    "file": "data/editions/223.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/223",
+    "sha256": "fb57c19a8d5e5220e146fa4811b834d9e15da622764d840846ca0af2134ed85b"
+  },
+  "224": {
+    "file": "data/editions/224.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/224",
+    "sha256": "878a56280c25b224b4693ae4698edb8369bbbe0ecd5a38500b68a1ec9ba5c9ee"
+  },
+  "225": {
+    "file": "data/editions/225.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/225",
+    "sha256": "b88004acdb61bff7d2aedaee8f5c4a33fc07f1a0406a2891a2e6c9faf3ef5e23"
+  },
+  "226": {
+    "file": "data/editions/226.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/226",
+    "sha256": "51dcc78f938bbdb748c37373512564f6f5cc047347b80771b0850c4277f3de8f"
+  },
+  "227": {
+    "file": "data/editions/227.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/227",
+    "sha256": "dc6b45dacc84b9efb8da27fcaf72d37aba87be38dfd2385250e303b75b138367"
+  },
+  "228": {
+    "file": "data/editions/228.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/228",
+    "sha256": "39c1509b84e6faab1f7fc4d13ebb506db42f7b5d4392913e417f5297586d8306"
+  },
+  "229": {
+    "file": "data/editions/229.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/229",
+    "sha256": "2b9ae551f5e1b84865a75321970a05ea8e976d2dbffb070f527da416648af7b7"
+  },
+  "230": {
+    "file": "data/editions/230.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/230",
+    "sha256": "221fc066eeacfe7b700bdca0b4912d730a5a6de26b2df23b2c2a096f36c54cc1"
+  },
+  "231": {
+    "file": "data/editions/231.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/231",
+    "sha256": "a7b3fd0955710b9fbc274e9f2820adf1744d437a2ec66e3e567c7e74ad242990"
+  },
+  "232": {
+    "file": "data/editions/232.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/232",
+    "sha256": "410a82de542f51cea5e832dc9d848809efbf6236c1ed7649abfae69d7bf25dd1"
+  },
+  "233": {
+    "file": "data/editions/233.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/233",
+    "sha256": "5c42411b137d0a1e50af15b080dc6634da0f9b09ac59536e60c9ff1439486486"
+  },
+  "234": {
+    "file": "data/editions/234.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/234",
+    "sha256": "5e5ca4cb35fa077ca51ca72de5e87c5392ca9821b47241506c91fcd232f01020"
+  },
+  "235": {
+    "file": "data/editions/235.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/235",
+    "sha256": "2188d1435efbabfdd0600c4e3cf1e352359656d3746107de48970625c5634c6b"
+  },
+  "236": {
+    "file": "data/editions/236.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/236",
+    "sha256": "d037da2c28f5becb040165b2d2f7cad898cce896ad4019cf223e4abb091c3817"
+  },
+  "237": {
+    "file": "data/editions/237.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/237",
+    "sha256": "0d1f420c16b2dd378bc02664c0dc770b9da7ecb8a8f577657d81b5c2a0b157fc"
+  },
+  "238": {
+    "file": "data/editions/238.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/238",
+    "sha256": "c0ef92394e2ce2bdedfc0efc469ed19382eb34fe4898d9c8a2c22adc4342ecdf"
+  },
+  "239": {
+    "file": "data/editions/239.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/239",
+    "sha256": "0f9126335f74f1e60c98620a68da430ca72d4ca8eca5756589bf6f2612ef5b7c"
+  },
+  "240": {
+    "file": "data/editions/240.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/240",
+    "sha256": "7918356d1e88185f5455af8c5050017193831a1ce0ad3fd55b6990a6af8c9243"
+  },
+  "241": {
+    "file": "data/editions/241.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/241",
+    "sha256": "1f7636e2d6f11b43ce54e9c31f372a1905813aab8455165969897be7988a7ffd"
+  },
+  "242": {
+    "file": "data/editions/242.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/242",
+    "sha256": "9bc9f8447f699293625ad079d834a402cb4ea9f787f4bd6bbbf65bfd1e808538"
+  },
+  "243": {
+    "file": "data/editions/243.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/243",
+    "sha256": "22fdb78c77ca6fb141c08969572efd1d56362e581ac05d99800c4b957918577d"
+  },
+  "244": {
+    "file": "data/editions/244.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/244",
+    "sha256": "8e16b5c66b45dcf03c803b7f7f9ba86898712ffa58304dbb36dffd777af439b3"
+  },
+  "245": {
+    "file": "data/editions/245.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/245",
+    "sha256": "ecc897a6cdfe97b4adb262294be9f9223e07b8a122369240674d9c9bd15460fb"
+  },
+  "246": {
+    "file": "data/editions/246.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/246",
+    "sha256": "fa1235a0aa3201e73c345ac87aa1a3b1677ef1787cd76802d2dd1f9ca3d35929"
+  },
+  "247": {
+    "file": "data/editions/247.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/247",
+    "sha256": "d542a58748edf419d40cd67a39de0ce42884e1c6ad6c9e1557687b31e3289eb0"
+  },
+  "248": {
+    "file": "data/editions/248.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/248",
+    "sha256": "291a85419c9f180d462b8872193167f48fe0ee6284ac250caf456aa6d536091f"
+  },
+  "249": {
+    "file": "data/editions/249.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/249",
+    "sha256": "ce4a95827dc354fb49b7a1d7d370332798fef784b9c31a59b2ac61d642771b1e"
+  },
+  "250": {
+    "file": "data/editions/250.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/250",
+    "sha256": "8a57534f63be941f08959562b39e4ba90270a0948ccf0f042fa471f5d0305459"
+  },
+  "251": {
+    "file": "data/editions/251.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/251",
+    "sha256": "a0cb5d768f6c37414b71413cbfcf1475dea6edd4bab071488ff03832045ca6de"
+  },
+  "252": {
+    "file": "data/editions/252.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/252",
+    "sha256": "c75a35098de24bd863336b84f7fd9869e3add46a2e3db53d2b25c596769e18f3"
+  },
+  "253": {
+    "file": "data/editions/253.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/253",
+    "sha256": "ea2675201a932db93bfdebb439295b663a738693cf8364217e70c1e0ebf48e03"
+  },
+  "254": {
+    "file": "data/editions/254.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/254",
+    "sha256": "60bb7505cae03d41b436813c5cab83a8ab0c6e0b24af78f49e48d22176ee50d9"
+  },
+  "255": {
+    "file": "data/editions/255.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/255",
+    "sha256": "ecb347ca9163b3e31cbdb13630477bb474086e155df329e1b8616ac1932448da"
+  },
+  "256": {
+    "file": "data/editions/256.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/256",
+    "sha256": "561eb5189a0b0a51e756460e7a6550df0486db5b5b98de57a86d98f9781dedb7"
+  },
+  "257": {
+    "file": "data/editions/257.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/257",
+    "sha256": "06ce7bc60d18f0b0db89cdfb0659de2c05274478d96c4abb38c36fea8fd1de01"
+  },
+  "258": {
+    "file": "data/editions/258.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/258",
+    "sha256": "41b7c90f7bde71336fd177e49bc1e845dcb8de2aa4f2b9d5557bb1fb0b083e1d"
+  },
+  "259": {
+    "file": "data/editions/259.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/259",
+    "sha256": "5514648fac2a7eaed717ddb6a7d791b7b2d88141dca6f5993d24d8918d225ee8"
+  },
+  "260": {
+    "file": "data/editions/260.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/260",
+    "sha256": "855802916158e511c9d7d2c1efde94e8735999fd285edeaa54f4120804d131ad"
+  },
+  "261": {
+    "file": "data/editions/261.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/261",
+    "sha256": "af771b3002b8a552d93d73edebbe84aa25ee0909c9a8c6c9a5958063be57165c"
+  },
+  "262": {
+    "file": "data/editions/262.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/262",
+    "sha256": "c3d23b289e3d7a10edf405821f64bcd9fd41cfba95967f2ddb0ba6bce58c353f"
+  },
+  "263": {
+    "file": "data/editions/263.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/263",
+    "sha256": "7c279cca49ac3ae90fe074349df75f74e81170763ce78bb20c71e78e19ea9b4b"
+  },
+  "264": {
+    "file": "data/editions/264.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/264",
+    "sha256": "3074af37ba957926553c72310d469ae15b6ef6f335dba0135863b32e3f3aaf38"
+  },
+  "265": {
+    "file": "data/editions/265.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/265",
+    "sha256": "46af41cb39de200667fb297493af2a3f9681d994f4426b5f16ee2c0e4b62d027"
+  },
+  "266": {
+    "file": "data/editions/266.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/266",
+    "sha256": "f4ef9805d5cba0b03f48785f7aa988ff47ccc02b636003cb34cd43a66a4ec91c"
+  },
+  "267": {
+    "file": "data/editions/267.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/267",
+    "sha256": "82bfcab6e67d6a7ec6cfc020f4dadd2fdfe5aa34a2018f4e7a4672c3c32f6821"
+  },
+  "268": {
+    "file": "data/editions/268.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/268",
+    "sha256": "eaec3f7d196665dba3465e1910524e076c465b7ecb0719d2cfe4a70d313aacd9"
+  },
+  "269": {
+    "file": "data/editions/269.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/269",
+    "sha256": "a836c4c9769b748093dfdbc49e402f46cb4b799d510d2431be086dbef50f5213"
+  },
+  "270": {
+    "file": "data/editions/270.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/270",
+    "sha256": "0bd88df00e406ef0240ba80e4067f74e0a15d71daa038db8f728cb0d4e274f51"
+  },
+  "271": {
+    "file": "data/editions/271.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/271",
+    "sha256": "60d04110d84471285b669cf6c51ff8804e9b1b2a6955501fa575fdfc11de4952"
+  },
+  "272": {
+    "file": "data/editions/272.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/272",
+    "sha256": "90bddade760d67e59ef0eec484c6b419115c41c5412af5792f56bc6177f14553"
+  },
+  "273": {
+    "file": "data/editions/273.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/273",
+    "sha256": "2e3ed63b5fa197fed5c2936b5785f79f67b5ec4165d09b66f1d063b97aefdc1c"
+  },
+  "274": {
+    "file": "data/editions/274.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/274",
+    "sha256": "3c03ae51000cb45caa5fd3ee240f01f33e94ed1608f78395c6a48a4caf8e3b65"
+  },
+  "275": {
+    "file": "data/editions/275.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/275",
+    "sha256": "727171fd89c3d9c6e2a4b0f83abe6d1a153bf5b8b9b6cc96dfb02feaa037d2e3"
+  },
+  "276": {
+    "file": "data/editions/276.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/276",
+    "sha256": "df5f1568e8a7dcfc3d8b1c9f70db2fc79480ad770e284b600f4d6dc342788629"
+  },
+  "277": {
+    "file": "data/editions/277.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/277",
+    "sha256": "f00cc97170c8ab9eb5d9f1d64cfa1474303b71bef745b89ac3f546ea83771170"
+  },
+  "278": {
+    "file": "data/editions/278.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/278",
+    "sha256": "a4e75ab84307dddfc05c12ea1ad5865fde4bd027769d939cdfc5ef6fb41ebea8"
+  },
+  "279": {
+    "file": "data/editions/279.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/279",
+    "sha256": "57ec4638630386715c3a429fd617d8af3c37a02f03609b0175099ffc347bc3b8"
+  },
+  "280": {
+    "file": "data/editions/280.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/280",
+    "sha256": "89411f91591c79626f8c7881ce0e4868dadd75c727ba7c16b96817dc5462f83c"
+  },
+  "281": {
+    "file": "data/editions/281.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/281",
+    "sha256": "f8eb30c8ca2230b71597556bd944d5ea4c8ac9d5a38a7058ebdd18c1839d4411"
+  },
+  "282": {
+    "file": "data/editions/282.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/282",
+    "sha256": "2c610cbff16283db05eb6788f2b981d98701e4051c267fd7a7207d6a55f3a6f0"
+  },
+  "283": {
+    "file": "data/editions/283.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/283",
+    "sha256": "fe6aad0e12fda9b58282b83a013b561218b8a4c19b8f466e53c6252ba81f1174"
+  },
+  "284": {
+    "file": "data/editions/284.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/284",
+    "sha256": "d5a0bb20657b3a04a6e6e7463c2489ac2e071eed6ea0efd96369da429e7c6b40"
+  },
+  "285": {
+    "file": "data/editions/285.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/285",
+    "sha256": "14d6fec220c54c2389efc276e7738a1eb3bde97afe26a2b60e0ec2baf3be466f"
+  },
+  "286": {
+    "file": "data/editions/286.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/286",
+    "sha256": "928481eeaf9575e8ebffaffd973120b0405090789a7cf49a0e770de66c14d765"
+  },
+  "292": {
+    "file": "data/editions/292.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied identical same-name copies; exact message provenance inferred; explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/292",
+    "sha256": "2b2b2da1f67650abb022b7ee0ee9a70a73bea70b750e1bdd46d9574904e941bc"
+  },
+  "295": {
+    "file": "data/editions/295.fb2",
+    "format": "fb2",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/295",
+    "sha256": "df5f1568e8a7dcfc3d8b1c9f70db2fc79480ad770e284b600f4d6dc342788629"
+  },
+  "297": {
+    "file": "data/editions/297.epub",
+    "format": "epub",
+    "rights": "owner-authorized",
+    "source": "Owner-supplied original download, filename match and explicit public redistribution approval",
+    "telegram": "https://t.me/books_AgKr/297",
+    "sha256": "f29133b050030ad6414388a4bc05e99646bd446fe32d78d0b58ad4c9cfbea6e7"
+  }
+}

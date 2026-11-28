@@ -8,6 +8,8 @@ on:
       - 'index.html'
       - 'styles.css'
       - 'tools/**'
+      - 'data/editions/**'
+      - '.gitattributes'
       - '.github/workflows/reader-tests.yml'
   workflow_dispatch:
 permissions:
@@ -21,6 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -B tools/verify_editions.py
       - run: python -B tools/sync_channel.py self-test
       - run: pip install playwright
       - run: python -m playwright install --with-deps chromium

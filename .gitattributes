@@ -1,0 +1,2 @@
+data/editions/*.fb2 -text
+data/editions/*.epub -text

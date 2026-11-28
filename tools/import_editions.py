@@ -71,12 +71,12 @@ def validate(path, fmt):
             infos = z.infolist()
             if len(infos) > 10000 or len({i.filename for i in infos}) != len(infos):
                 raise ValueError("Invalid EPUB directory")
-            if z.read("mimetype") != b"application/epub+zip":
-                raise ValueError("Not an EPUB document")
             if any(i.file_size > MAX or i.flag_bits & 1 for i in infos):
                 raise ValueError("Oversized or encrypted EPUB entry")
             if sum(i.file_size for i in infos) > 128*1024*1024:
                 raise ValueError("Oversized expanded EPUB archive")
+            if z.getinfo("mimetype").file_size != 20 or z.read("mimetype") != b"application/epub+zip":
+                raise ValueError("Not an EPUB document")
             root = safe_xml(z.read("META-INF/container.xml"))
             package = root.find(".//{*}rootfile")
             if package is None:

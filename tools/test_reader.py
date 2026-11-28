@@ -76,7 +76,7 @@ def main():
                 page.evaluate("window.scrollTo({top:1800,behavior:'instant'})")
                 page.wait_for_timeout(500)
                 assert page.evaluate("Number(localStorage.getItem('christie-reader-v1:position:edition:135'))")>0
-                page.locator("#back").click()
+                page.locator("#reader-back").click()
                 page.locator(".book-card").filter(has_text="Таинственный противник").get_by_role("button",name="Читать",exact=True).click()
                 first=page.locator(".edition-row").filter(has_text="2008")
                 first.get_by_role("button",name="Читать",exact=True).click()

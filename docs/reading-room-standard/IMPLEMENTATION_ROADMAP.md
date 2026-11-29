@@ -1,5 +1,5 @@
 # Карта запуска литературной читальни в Telegram — обязательный регламент
-Версия 2.0 • 29.11.2026 • Начинать новый чат с [START_NEW_CHAT.txt](START_NEW_CHAT.txt).
+Версия 2.1 • 29.11.2026 • Начинать новый чат с [START_NEW_CHAT.txt](START_NEW_CHAT.txt).
 
 ## 0. Что должно получиться
 
@@ -19,7 +19,7 @@
 | Развёртывание проверенной коллекции | [Pages run](https://github.com/Sivition/herbert-wells-reader/actions/runs/46278813427) |
 | Универсальный шаблон публикации | [publish_read_button.py](publish_read_button.py) — адаптация успешного скрипта, не заявлять о живом тесте нового шаблона |
 
-Открыть фактические файлы эталона через GitHub-коннектор. Читать README, app.js, edition-reader.js, index.html, styles.css, data/catalog.json, data/editions/index.json и tools. Сверить схемы, не копировать ID, автора, ссылки и тексты старого проекта. Зафиксировать SHA исходников. Дополнительные материалы: [TECHNICAL_STANDARD.md](TECHNICAL_STANDARD.md), [PREFLIGHT_AND_RECOVERY.md](PREFLIGHT_AND_RECOVERY.md), [EXISTING_CHANNEL_IMPORT.md](EXISTING_CHANNEL_IMPORT.md). При расхождении последовательности этапов следовать этому регламенту v2.0, а не историческим заметкам.
+Открыть фактические файлы эталона через GitHub-коннектор. Читать README, app.js, edition-reader.js, index.html, styles.css, data/catalog.json, data/editions/index.json и tools. Сверить схемы, не копировать ID, автора, ссылки и тексты старого проекта. Зафиксировать SHA исходников. Дополнительные материалы: [TECHNICAL_STANDARD.md](TECHNICAL_STANDARD.md), [PREFLIGHT_AND_RECOVERY.md](PREFLIGHT_AND_RECOVERY.md), [EXISTING_CHANNEL_IMPORT.md](EXISTING_CHANNEL_IMPORT.md). При расхождении последовательности этапов следовать этому регламенту v2.1, а не историческим заметкам.
 
 ## 2. Начало: зафиксировать входные данные один раз
 
@@ -36,6 +36,7 @@
 ## 3. Web MCP Bridge — как вести работу в обычном чате
 
 ### 3.1 Подключение
+**Обязательно:** выполнить [BRIDGE_INJECT_INSTRUCTIONS.md](BRIDGE_INJECT_INSTRUCTIONS.md) — точный порядок запуска нового чата, кнопка Inject instructions, настройки AutoInject/AutoSend/Reminder, каталог инструментов, возобновление и разбор ошибок. Версия и настройки установленного экземпляра проверяются отдельно.
 Использовать уже установленный мост. Не переустанавливать рабочую систему. Если отсутствует блок WMB, владелец активирует расширение в текущем чате и возвращает его штатное сообщение. Bridge — средство выполнения конкретного вызова, не фоновый исполнитель. GitHub-коннектор использовать напрямую в ChatGPT для массовых операций с репозиторием. Не делать сотни кликов в браузере GitHub.
 
 Если схема инструмента неизвестна, один раз вызвать wmb/list_tools по серверу или запросу. Не изобретать инструменты, имена, обязательные параметры. Вызов Bridge — ровно один JSON-объект на одной строке внутри fenced-блока json, без поясняющего текста в том же ответе, если мост требует такой формат. Например:
@@ -115,7 +116,7 @@ pageId=2 — только пример, использовать фактиче�
 
 ## 8. Репозиторий, код и Pages
 
-Создать отдельный repo при необходимости; проверить правильный owner/name, main, право записи. GitHub Pages — публичный HTTP-доступ, даже если интерфейс скрывает скачивание. Если содержимое разрешено публиковать, использовать статическую архитектуру без серверных секретов. Не добавлять лицензию на чужие тексты и не менять видимость действующих проектов без указания.
+Создать отдельный repo при необходимости; проверить правильный owner/name, main, право записи. Для нового проекта настроить GitHub Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save; включить HTTPS, если доступно. Если коннектор не поддерживает настройку Pages, владелец выполняет этот единственный шаг через интерфейс GitHub; не угадывать API и не менять настройки других репозиториев. Если уже настроено Actions-развёртывание, сохранить существующий механизм и проверить успешный workflow. GitHub Pages — публичный HTTP-доступ, даже если интерфейс скрывает скачивание. Если содержимое разрешено публиковать, использовать статическую архитектуру без серверных секретов. Не добавлять лицензию на чужие тексты и не менять видимость действующих проектов без указания.
 
 Перенести с эталона working index.html, app.js, edition-reader.js, styles.css и зависимости. Уэллс — пример FB2/HTML/RTF; Кристи — EPUB и аудио, если требуется. Адаптировать имя автора, категории, идентификаторы локального хранилища, regex/URL канала, подписи, цвета и аватар. EditionReader подключить до app.js. Проверить синтаксис JS, не оставлять ссылок на старого автора. При изменениях обновить cache query параметр. Проверить только необходимые функции, не изобретать новый интерфейс с нуля.
 
@@ -187,7 +188,7 @@ $p="$env:TEMP\wells_complete.py"; Invoke-WebRequest -UseBasicParsing "https://ra
 
 Пример команды (перед выдачей заменить ВСЕ значения на реальные, включая имя файла/папку; username без @, точный chat-id, author; --apply только при поручении публикации):
 ```powershell
-$p="$env:USERPROFILE\LocalWorkAgentWorkspace\publish_read_button.py"; $r="$env:USERPROFILE\LocalWorkAgentWorkspace\AUTHOR_button_receipt.json"; if (!(Test-Path -LiteralPath $p)) { throw "Script not found" }; $null=Read-Host "Copy bot token in BotFather, return here, press Enter WITHOUT pasting"; $env:READING_ROOM_TOKEN=(Get-Clipboard -Raw).Trim(); try { python $p --channel "CHANNEL_USERNAME" --chat-id=-1001234567890 --bot "BOT_USERNAME" --author "ИМЯ АВТОРА" --receipt $r --apply } finally { Remove-Item Env:READING_ROOM_TOKEN -ErrorAction SilentlyContinue }
+$p="$env:USERPROFILE\LocalWorkAgentWorkspace\publish_read_button.py"; $r="$env:USERPROFILE\LocalWorkAgentWorkspace\AUTHOR_button_receipt.json"; if (!(Test-Path -LiteralPath $p)) { throw "Script not found" }; $null=Read-Host "Copy bot token in BotFather, return here, press Enter WITHOUT pasting"; try { $clip=Get-Clipboard -Raw -ErrorAction Stop; if ([string]::IsNullOrWhiteSpace($clip)) { throw "Clipboard is empty" }; $env:READING_ROOM_TOKEN=$clip.Trim(); python $p --channel "CHANNEL_USERNAME" --chat-id=-1001234567890 --bot "BOT_USERNAME" --author "ИМЯ АВТОРА" --receipt $r --apply } finally { Remove-Item Env:READING_ROOM_TOKEN -ErrorAction SilentlyContinue; Remove-Variable clip -ErrorAction SilentlyContinue }
 ```
 Инструкция владельцу: выполнить строку; после появления приглашения перейти в BotFather, скопировать только токен нужного бота, вернуться в PowerShell, нажать Enter **не вставляя токен**. Скрипт прочитает буфер сам, переменная будет очищена. После успешного запуска можно очистить буфер обмена. Если токен оказался в чате/скриншоте/журнале, перевыпустить через BotFather, не копировать прежний секрет в документы. Уже опубликованная URL-кнопка от смены токена не меняет адрес.
 
@@ -203,6 +204,7 @@ $p="$env:USERPROFILE\LocalWorkAgentWorkspace\publish_read_button.py"; $r="$env:U
 - Старые попытки скрытого ввода токена у Уэллса провалились из-за ввода/буфера. Рабочий итог получен через считывание буфера после приглашения, SUCCESS: https://t.me/HW_books/244. В документации не сохранять ни один реальный токен.
 
 ## 12. Приёмка и финальный отчёт
+Если поручена регулярная публикация, отдельно сверить имеющиеся посты и запланированную очередь, сформировать не менее 14 будних дней только при наличии разрешённых материалов и возможностей штатного планирования; проверить реальные даты/очередь. Не выдавать локальный план за опубликованную очередь; не включать обязательное расписание, если владелец просит только создать читальню.
 
 | Контрольная точка | Доказательство |
 |---|---|

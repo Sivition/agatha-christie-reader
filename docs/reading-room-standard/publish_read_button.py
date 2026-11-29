@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Publish/pin exactly one Telegram navigation post. No external dependencies.
-Token is supplied ONLY via WELLS_TOKEN or READING_ROOM_TOKEN environment variable.
+Token is supplied ONLY via READING_ROOM_TOKEN environment variable.
 Use with the owner's explicit authorization, for their own bot/channel.
 """
 import argparse
@@ -33,7 +33,7 @@ def main():
         fail("Invalid usernames; omit @ and use exact Telegram names.")
     if not str(a.chat_id).startswith("-100"):
         fail("Use the verified negative Bot API channel ID.")
-    token = (os.environ.get("READING_ROOM_TOKEN") or os.environ.get("WELLS_TOKEN") or "").strip()
+    token = (os.environ.get("READING_ROOM_TOKEN") or "").strip()
     if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", token):
         fail("No valid token in environment. Copy it locally; never send it in chat.")
     url = "https://t.me/" + a.bot + "?startapp"
@@ -87,7 +87,7 @@ def main():
         saved = json.loads(a.receipt.read_text(encoding="utf-8"))
         if any(saved.get(k) != v for k, v in identity.items()):
             fail("Receipt belongs to another bot/channel; do not overwrite.")
-        if saved.get("state") == "sending":
+        if saved.get("state") in {"sending", "sent_unverified"}:
             fail("Previous send uncertain. Inspect channel history, find and pin the existing post if present. Do not resend blindly.")
         mid = saved.get("message_id")
         if saved.get("state") != "sent" or type(mid) is not int or mid <= 0:
@@ -99,9 +99,10 @@ def main():
         msg = api("sendMessage", chat_id=a.chat_id, text=text,
                   reply_markup=markup, disable_notification=True)
         mid = msg["message_id"]
-        atomic_json(a.receipt, dict(identity, state="sent", message_id=mid))
         if not has_button(msg):
+            atomic_json(a.receipt, dict(identity, state="sent_unverified", message_id=mid))
             fail("Post created but button not confirmed. Inspect channel; do not resend.")
+        atomic_json(a.receipt, dict(identity, state="sent", message_id=mid))
     api("pinChatMessage", chat_id=a.chat_id, message_id=mid, disable_notification=True)
     verified = api("getChat", chat_id=a.chat_id).get("pinned_message") or {}
     if verified.get("message_id") != mid or not has_button(verified):

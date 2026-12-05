@@ -1,0 +1,44 @@
+/* Shared UI for legacy catalog views; design reference: Chekhov MAX v12.
+   Author-specific identity, media, catalog and accent colors remain in the host. */
+:root{--ui-hero:#e9ede3;--ui-hero-line:#c9d4c8;--ui-radius:15px;--ui-serif:Georgia,'Times New Roman',serif}
+:root[data-theme="dark"]{--ui-hero:#26362f;--ui-hero-line:var(--line)}
+.masthead{gap:12px;padding-block:12px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.masthead .brand{min-width:0}.masthead .monogram{border-radius:13px;width:42px;height:42px;font-size:21px}
+.masthead h1{font-size:clamp(20px,4.4vw,27px);overflow-wrap:anywhere}
+.masthead .eyebrow{letter-spacing:.08em;font-size:9px}
+.masthead .icon-button{border-radius:12px;flex-shrink:0}
+#library .intro{background:var(--ui-hero);border:1px solid var(--ui-hero-line);color:var(--ink);border-radius:20px;padding:clamp(20px,5vw,36px)}
+#library .intro h2{font-size:clamp(27px,6vw,43px);letter-spacing:-.025em;margin-bottom:10px}
+#library .intro p,#library .intro .eyebrow{color:var(--muted)}
+#library .intro .eyebrow{margin-bottom:8px}
+.reader-ui-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.reader-ui-actions button{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:11px;font-size:13px;font-weight:650;min-height:44px}
+.reader-ui-stats{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 14px;padding:14px 16px;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--ui-radius)}
+.reader-ui-stats h2{font:500 1.2rem var(--ui-serif);margin:0 0 4px}
+.reader-ui-stats p{color:var(--muted);font-size:12px;margin:0}
+.reader-ui-stats progress{grid-column:1/-1;width:100%;height:7px;accent-color:var(--accent)}
+.reader-ui-stats button{border-radius:11px;min-height:44px;font-size:12px}
+#sections{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px}
+#sections button{border-radius:12px;text-align:left;min-height:48px;line-height:1.35;overflow-wrap:anywhere;white-space:normal}
+#sections button.selected{background:var(--accent);color:var(--accent-ink)}
+.book-card{border-radius:var(--ui-radius);padding:16px;box-shadow:none}
+.book-card h3{font-size:clamp(18px,3vw,21px);line-height:1.3}
+.book-card .book-actions button,.edition-buttons button{border-radius:10px;overflow-wrap:anywhere}
+.book-card .reader-ui-read-marker{font-size:11px;color:var(--muted)}
+.reader-ui-mark{margin-top:12px;border-radius:11px;color:var(--ink)}
+.reader-ui-mark[aria-pressed="true"],.reader-ui-stats button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+#book-details{padding:clamp(15px,4vw,24px);border-radius:var(--ui-radius)}
+#reader-controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center;top:0;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--line)}
+#reader-controls button{border-radius:10px;font-size:12px;min-width:40px;min-height:44px;padding:8px 10px}
+#reader-controls .reader-ui-progress{flex:1 0 100%;width:100%;height:4px;accent-color:var(--accent)}
+#book-text{max-width:60ch;margin-inline:auto;line-height:1.72;hyphens:auto}
+#book-text .reading-title{text-align:center;font-weight:500;line-height:1.2}
+.reader-ui-finish{max-width:60ch;margin:30px auto 0;padding:16px;border:1px solid var(--line);background:var(--surface);border-radius:var(--ui-radius)}
+.reader-ui-finish .reader-ui-mark{margin:0;width:100%}
+@media(max-width:550px){.masthead{padding-inline:14px}.masthead .monogram{width:38px;height:38px}
+#library .intro{padding:20px 17px;border-radius:16px}.reader-ui-stats{padding:12px}
+#sections{grid-template-columns:repeat(2,minmax(0,1fr))}
+#sections button{font-size:12px;padding:10px 11px}.book-card{padding:15px}
+#reader-controls button{padding:8px;font-size:11px}#book-text{padding-inline:4px}}
+@media(max-width:310px){.reader-ui-stats{grid-template-columns:1fr}.reader-ui-stats button{justify-self:start}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
